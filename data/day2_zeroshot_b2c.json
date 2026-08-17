@@ -1,0 +1,465 @@
+{
+  "timestamp": "2026-08-14T17:22:45.771483",
+  "direction": "Bangla_to_Chatgaiya",
+  "technique": "zero_shot",
+  "model": "mT5-small",
+  "total_pairs": 65,
+  "prompt_template": "translate Bangla to Chatgaiya: {text}",
+  "results": [
+    {
+      "id": 0,
+      "bangla_input": "কারিগর ভাঙ্গা ঘরে থাকে",
+      "chatgaiya_reference": "কারিগর ভাঙ্গা ঘরত থাহে",
+      "model_output": "<extra_id_0> - Bengali",
+      "prompt_used": "translate Bangla to Chatgaiya: কারিগর ভাঙ্গা ঘরে থাকে..."
+    },
+    {
+      "id": 1,
+      "bangla_input": "দাঁত ভেঙ্গে ফেলবো",
+      "chatgaiya_reference": "দাঁত ভাঙি ফেলাইয়্যুম",
+      "model_output": "<extra_id_0> Bangla Chatga",
+      "prompt_used": "translate Bangla to Chatgaiya: দাঁত ভেঙ্গে ফেলবো..."
+    },
+    {
+      "id": 2,
+      "bangla_input": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+      "chatgaiya_reference": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+      "model_output": "<extra_id_0> - The voice of Bengali",
+      "prompt_used": "translate Bangla to Chatgaiya: গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে..."
+    },
+    {
+      "id": 3,
+      "bangla_input": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+      "chatgaiya_reference": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: আনা দিয়ে বড় কাঁঠাল কিনে দেবে..."
+    },
+    {
+      "id": 4,
+      "bangla_input": "চুপ করে কেন বেলা কিছু বলছি না",
+      "chatgaiya_reference": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: চুপ করে কেন বেলা কিছু বলছি না..."
+    },
+    {
+      "id": 5,
+      "bangla_input": "তাহলে ভাত কম খাবো",
+      "chatgaiya_reference": "তঁইলে ভাত হম হাইয়্যুম",
+      "model_output": "<extra_id_0>.com.bd",
+      "prompt_used": "translate Bangla to Chatgaiya: তাহলে ভাত কম খাবো..."
+    },
+    {
+      "id": 6,
+      "bangla_input": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+      "chatgaiya_reference": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+      "model_output": "<extra_id_0> । ।",
+      "prompt_used": "translate Bangla to Chatgaiya: তুঁই না দিলে আমি আমার নানার কাছে যাবো..."
+    },
+    {
+      "id": 7,
+      "bangla_input": "না জানি খেতে কেমন হবে",
+      "chatgaiya_reference": "ন জানি হাইতে ক্যান অইব্যু",
+      "model_output": "<extra_id_0> Chat , Chat Chat and Messenger",
+      "prompt_used": "translate Bangla to Chatgaiya: না জানি খেতে কেমন হবে..."
+    },
+    {
+      "id": 8,
+      "bangla_input": "ভাত খাবো না রাগ করছি আমার মনে জ্বালা",
+      "chatgaiya_reference": "ভাত ন হাইয়্যুম গুসসা ওইয়্যুম অ্যাঁর মনত জ্বালা",
+      "model_output": "<extra_id_0> - Bangla Chat -",
+      "prompt_used": "translate Bangla to Chatgaiya: ভাত খাবো না রাগ করছি আমার মনে জ্বালা..."
+    },
+    {
+      "id": 9,
+      "bangla_input": "সে কোন বায়না ধরে না",
+      "chatgaiya_reference": "ইতে হোন বায়না ন ধরি",
+      "model_output": "<extra_id_0> - Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: সে কোন বায়না ধরে না..."
+    },
+    {
+      "id": 10,
+      "bangla_input": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত",
+      "chatgaiya_reference": "ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু",
+      "model_output": "<extra_id_0> - Bangla News",
+      "prompt_used": "translate Bangla to Chatgaiya: প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত..."
+    },
+    {
+      "id": 11,
+      "bangla_input": "গল্প লিখে বাঁচায়",
+      "chatgaiya_reference": "গফ লিহে বাঁচায়",
+      "model_output": "<extra_id_0> bangla chat -",
+      "prompt_used": "translate Bangla to Chatgaiya: গল্প লিখে বাঁচায়..."
+    },
+    {
+      "id": 12,
+      "bangla_input": "কখনো কথা বলে কখনো চুপ থাকে",
+      "chatgaiya_reference": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+      "model_output": "<extra_id_0> Chat, Chat, Chat",
+      "prompt_used": "translate Bangla to Chatgaiya: কখনো কথা বলে কখনো চুপ থাকে..."
+    },
+    {
+      "id": 13,
+      "bangla_input": "তুই কোন স্কুলে পড়",
+      "chatgaiya_reference": "তুঁই হোন স্কুলত ফর",
+      "model_output": "<extra_id_0>",
+      "prompt_used": "translate Bangla to Chatgaiya: তুই কোন স্কুলে পড়..."
+    },
+    {
+      "id": 14,
+      "bangla_input": "তুই খেয়ে ঘুমাতে শুরু কর",
+      "chatgaiya_reference": "তুঁই হাই গুমজন শুরু গর",
+      "model_output": "<extra_id_0> আমার মেয়ে!",
+      "prompt_used": "translate Bangla to Chatgaiya: তুই খেয়ে ঘুমাতে শুরু কর..."
+    },
+    {
+      "id": 15,
+      "bangla_input": "বাঘ মামা শিয়ালের উপরে রাগ",
+      "chatgaiya_reference": "বাঘ মামা শিয়ালর উদ্দি গুসসা",
+      "model_output": "<extra_id_0> - Bangla News",
+      "prompt_used": "translate Bangla to Chatgaiya: বাঘ মামা শিয়ালের উপরে রাগ..."
+    },
+    {
+      "id": 16,
+      "bangla_input": "নতুন রাজা দরকার নেই আমাদের",
+      "chatgaiya_reference": "নয়া রাজা দরহার নাই অ্যাঁরার",
+      "model_output": "<extra_id_0> - Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: নতুন রাজা দরকার নেই আমাদের..."
+    },
+    {
+      "id": 17,
+      "bangla_input": "ভাল লাগবে",
+      "chatgaiya_reference": "গম লাইব্যু",
+      "model_output": "<extra_id_0> Chat - Chat Online",
+      "prompt_used": "translate Bangla to Chatgaiya: ভাল লাগবে..."
+    },
+    {
+      "id": 18,
+      "bangla_input": "এতো রাতে কি কাজ আমাকে বল",
+      "chatgaiya_reference": "এদ্দুর রাইতে কি কাম অ্যাঁরে হ",
+      "model_output": "<extra_id_0> যেভাবে...",
+      "prompt_used": "translate Bangla to Chatgaiya: এতো রাতে কি কাজ আমাকে বল..."
+    },
+    {
+      "id": 19,
+      "bangla_input": "তুঁই কার ছেলে",
+      "chatgaiya_reference": "তুঁই হার ফোয়া",
+      "model_output": "<extra_id_0> Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: তুঁই কার ছেলে..."
+    },
+    {
+      "id": 20,
+      "bangla_input": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+      "chatgaiya_reference": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি..."
+    },
+    {
+      "id": 21,
+      "bangla_input": "অহংকারে তোর পা মাটিতে পড়েছে না",
+      "chatgaiya_reference": "দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে",
+      "model_output": "<extra_id_0> . com .",
+      "prompt_used": "translate Bangla to Chatgaiya: অহংকারে তোর পা মাটিতে পড়েছে না..."
+    },
+    {
+      "id": 22,
+      "bangla_input": "তার উপরে আবার মিষ্টি মিষ্টি বাতাস",
+      "chatgaiya_reference": "তার উদ্দি আবার মিডে মিডে বাতাস",
+      "model_output": "<extra_id_0> এবং আমি",
+      "prompt_used": "translate Bangla to Chatgaiya: তার উপরে আবার মিষ্টি মিষ্টি বাতাস..."
+    },
+    {
+      "id": 23,
+      "bangla_input": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই",
+      "chatgaiya_reference": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+      "model_output": "<extra_id_0> - bangla news",
+      "prompt_used": "translate Bangla to Chatgaiya: বছর আপনি তো আমাকে খুব অপমান করেছে সবাই..."
+    },
+    {
+      "id": 24,
+      "bangla_input": "তার গায়ের রঙ বাদামী",
+      "chatgaiya_reference": "ইতার রঙ বাদামী",
+      "model_output": "<extra_id_0> - Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: তার গায়ের রঙ বাদামী..."
+    },
+    {
+      "id": 25,
+      "bangla_input": "অনেক গাড়ি যায় রাস্তায় এমন করে",
+      "chatgaiya_reference": "বহুত গাড়ি যার রাস্তাত এন গরে",
+      "model_output": "<extra_id_0> নিয়ে যান",
+      "prompt_used": "translate Bangla to Chatgaiya: অনেক গাড়ি যায় রাস্তায় এমন করে..."
+    },
+    {
+      "id": 26,
+      "bangla_input": "তীর তার পায়ের মাটিতে পড়েছে",
+      "chatgaiya_reference": "তীর ইতার ঠ্যাংঅর মেডিত ফইজ্জে",
+      "model_output": "<extra_id_0> Taiya - Tajikistan",
+      "prompt_used": "translate Bangla to Chatgaiya: তীর তার পায়ের মাটিতে পড়েছে..."
+    },
+    {
+      "id": 27,
+      "bangla_input": "সব লোক অনেক ভাল মনে হচ্ছে",
+      "chatgaiya_reference": "হক্কল লোক বহুত গম মনত অইলদে",
+      "model_output": "<extra_id_0> সব লোক",
+      "prompt_used": "translate Bangla to Chatgaiya: সব লোক অনেক ভাল মনে হচ্ছে..."
+    },
+    {
+      "id": 28,
+      "bangla_input": "আমি বাংলায় গান গাই",
+      "chatgaiya_reference": "অ্যাঁই বাংলত গান গাঁই",
+      "model_output": "<extra_id_0> আমি বাংলা গান",
+      "prompt_used": "translate Bangla to Chatgaiya: আমি বাংলায় গান গাই..."
+    },
+    {
+      "id": 29,
+      "bangla_input": "সে ভাষণ দেয়া শুরু করেছে",
+      "chatgaiya_reference": "ইতে ভাষণ দন শুরু গইজ্জে",
+      "model_output": "<extra_id_0> - Biblepage.com",
+      "prompt_used": "translate Bangla to Chatgaiya: সে ভাষণ দেয়া শুরু করেছে..."
+    },
+    {
+      "id": 30,
+      "bangla_input": "রাস্তা আমার জীবন",
+      "chatgaiya_reference": "রাস্তা অ্যাঁর জীবন",
+      "model_output": "<extra_id_0> Chatgaiya রাস্তা | Chatgaiya Chatgaiya Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat Bangla Chat",
+      "prompt_used": "translate Bangla to Chatgaiya: রাস্তা আমার জীবন..."
+    },
+    {
+      "id": 31,
+      "bangla_input": "মার্কেটিং করে আসার পর",
+      "chatgaiya_reference": "মার্কেডিং গরে আইসসিল ফর",
+      "model_output": "<extra_id_0> পরে",
+      "prompt_used": "translate Bangla to Chatgaiya: মার্কেটিং করে আসার পর..."
+    },
+    {
+      "id": 32,
+      "bangla_input": "সংসারে কিছু মানুষ আছে তারা সুখে থাকতে চায় না",
+      "chatgaiya_reference": "সংসারত কিসু মানুষ আছে ইতারা সুখত থাইতে ন চায়",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: সংসারে কিছু মানুষ আছে তারা সুখে থাকতে চায় না..."
+    },
+    {
+      "id": 33,
+      "bangla_input": "সে খাওয়া থেমে বলল",
+      "chatgaiya_reference": "ইতে হাওন থেমে হইলো",
+      "model_output": "<extra_id_0> - Bangla News",
+      "prompt_used": "translate Bangla to Chatgaiya: সে খাওয়া থেমে বলল..."
+    },
+    {
+      "id": 34,
+      "bangla_input": "৩ দিনের জন্য এসেছিস সবাই",
+      "chatgaiya_reference": "৩ দিনর লাই আইচ্চুস বেজ্ঞুন",
+      "model_output": "<extra_id_0> - -  <extra_id_1> -",
+      "prompt_used": "translate Bangla to Chatgaiya: ৩ দিনের জন্য এসেছিস সবাই..."
+    },
+    {
+      "id": 35,
+      "bangla_input": "সে তো ভুলে গেল সে পাতা ধরে আছে",
+      "chatgaiya_reference": "ইতে তো ভুলে গিল ইতে পাতা ধরি আছে",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: সে তো ভুলে গেল সে পাতা ধরে আছে..."
+    },
+    {
+      "id": 36,
+      "bangla_input": "আমার বান্ধবি গিয়ে গল্প করে",
+      "chatgaiya_reference": "অ্যাঁর বান্ধবি গিয়্যি গফ গরে",
+      "model_output": "<extra_id_0>gaiya - हिन्दी",
+      "prompt_used": "translate Bangla to Chatgaiya: আমার বান্ধবি গিয়ে গল্প করে..."
+    },
+    {
+      "id": 37,
+      "bangla_input": "কালকে আমি চলে যাবো",
+      "chatgaiya_reference": "হালিয়্যে অ্যাঁই চলি যাইয়্যুম",
+      "model_output": "<extra_id_0> - The voice of India",
+      "prompt_used": "translate Bangla to Chatgaiya: কালকে আমি চলে যাবো..."
+    },
+    {
+      "id": 38,
+      "bangla_input": "এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে",
+      "chatgaiya_reference": "এই যে দূরে অটঁ গাছ দেহা যার",
+      "model_output": "<extra_id_0> Bangla to Chatga",
+      "prompt_used": "translate Bangla to Chatgaiya: এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে..."
+    },
+    {
+      "id": 39,
+      "bangla_input": "কুকুর তাকে ঘিরে এমন করে",
+      "chatgaiya_reference": "কুত্তা ইতারে ঘিরে এন গরে",
+      "model_output": "<extra_id_0> - Part 3",
+      "prompt_used": "translate Bangla to Chatgaiya: কুকুর তাকে ঘিরে এমন করে..."
+    },
+    {
+      "id": 40,
+      "bangla_input": "সে আমাকে দেখে বলল কে",
+      "chatgaiya_reference": "ইতে অ্যাঁরে চ্যাঁই হইলো কেডা",
+      "model_output": "<extra_id_0> - Chat - <extra_id_1> - <extra_id_2> - <extra_id_3> - <extra_id_4> - -",
+      "prompt_used": "translate Bangla to Chatgaiya: সে আমাকে দেখে বলল কে..."
+    },
+    {
+      "id": 41,
+      "bangla_input": "রাজা রানী একটা বড় বাড়িতে থাকে",
+      "chatgaiya_reference": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+      "model_output": "<extra_id_0> - Chatga Jakarte",
+      "prompt_used": "translate Bangla to Chatgaiya: রাজা রানী একটা বড় বাড়িতে থাকে..."
+    },
+    {
+      "id": 42,
+      "bangla_input": "আমি চাচার সাথে একটু খাতির করার চেষ্টা করি",
+      "chatgaiya_reference": "অ্যাঁই চাচার লগে এক্কানা খাতির গরিবের চেষ্টা গরি",
+      "model_output": "<extra_id_0> আমি চাচার চেষ্টা",
+      "prompt_used": "translate Bangla to Chatgaiya: আমি চাচার সাথে একটু খাতির করার চেষ্টা করি..."
+    },
+    {
+      "id": 43,
+      "bangla_input": "গরু চোরের ছেলে এখন মুরগি চোর হয়েছে",
+      "chatgaiya_reference": "গরু চোরের ফোয়া এহন কুরো চোর হইয়্যে",
+      "model_output": "<extra_id_0> Bangla to Chatga",
+      "prompt_used": "translate Bangla to Chatgaiya: গরু চোরের ছেলে এখন মুরগি চোর হয়েছে..."
+    },
+    {
+      "id": 44,
+      "bangla_input": "তাদের মা কিন্তু বড় মেয়েকে ভালোবাসে",
+      "chatgaiya_reference": "ইতারার মা কিন্তু ডঁর মাইয়্যারে ভালোবাসে",
+      "model_output": "<extra_id_0> মেয়েকে ভালোবাসে",
+      "prompt_used": "translate Bangla to Chatgaiya: তাদের মা কিন্তু বড় মেয়েকে ভালোবাসে..."
+    },
+    {
+      "id": 45,
+      "bangla_input": "জমিদার আমরা জমিদার",
+      "chatgaiya_reference": "জমিদার অ্যাঁরা জমিদার",
+      "model_output": "<extra_id_0> Chat Chat -",
+      "prompt_used": "translate Bangla to Chatgaiya: জমিদার আমরা জমিদার..."
+    },
+    {
+      "id": 46,
+      "bangla_input": "কাক বুঝে না দুঃখ",
+      "chatgaiya_reference": "কাউয়া ন বুজে দুক",
+      "model_output": "<extra_id_0> - Chatgagalu.com",
+      "prompt_used": "translate Bangla to Chatgaiya: কাক বুঝে না দুঃখ..."
+    },
+    {
+      "id": 47,
+      "bangla_input": "আমার রাত আমার ভোরে",
+      "chatgaiya_reference": "অ্যাঁর রাইত অ্যাঁর পইত্তে",
+      "model_output": "<extra_id_0> আমার রাত",
+      "prompt_used": "translate Bangla to Chatgaiya: আমার রাত আমার ভোরে..."
+    },
+    {
+      "id": 48,
+      "bangla_input": "আমাকে একটা মাছ দেবার জন্য",
+      "chatgaiya_reference": "অ্যাঁরে উজ্ঞো মাছ দিবেল লাই",
+      "model_output": "<extra_id_0> Chat Room - Chat Room",
+      "prompt_used": "translate Bangla to Chatgaiya: আমাকে একটা মাছ দেবার জন্য..."
+    },
+    {
+      "id": 49,
+      "bangla_input": "দেখা করে খবর শুনে",
+      "chatgaiya_reference": "দেহা গরে হবর শুনি",
+      "model_output": "<extra_id_0> है . .",
+      "prompt_used": "translate Bangla to Chatgaiya: দেখা করে খবর শুনে..."
+    },
+    {
+      "id": 50,
+      "bangla_input": "সেই আমাদের রাজা আজকে থেকে",
+      "chatgaiya_reference": "ইতেই অ্যাঁরার রাজা আজিয়ে তুন",
+      "model_output": "<extra_id_0> যেখানে :",
+      "prompt_used": "translate Bangla to Chatgaiya: সেই আমাদের রাজা আজকে থেকে..."
+    },
+    {
+      "id": 51,
+      "bangla_input": "আমার যা কথা ছিল বন্ধু",
+      "chatgaiya_reference": "অ্যাঁর যা হথা আইসসিল বন্ধু",
+      "model_output": "<extra_id_0> কথা ছিল",
+      "prompt_used": "translate Bangla to Chatgaiya: আমার যা কথা ছিল বন্ধু..."
+    },
+    {
+      "id": 52,
+      "bangla_input": "আমি যখন বলছি তখন সে আমার কাছে ঘুমাতে",
+      "chatgaiya_reference": "অ্যাঁই যেত্তে হইদ্দি তহন ইতে অ্যাঁর কাছে গুমজন",
+      "model_output": "<extra_id_0> আমার কাছে",
+      "prompt_used": "translate Bangla to Chatgaiya: আমি যখন বলছি তখন সে আমার কাছে ঘুমাতে..."
+    },
+    {
+      "id": 53,
+      "bangla_input": "ও এখন কিছু করে না",
+      "chatgaiya_reference": "ইতে এহন কিসু ন গরে",
+      "model_output": "<extra_id_0> Chat - Chat online",
+      "prompt_used": "translate Bangla to Chatgaiya: ও এখন কিছু করে না..."
+    },
+    {
+      "id": 54,
+      "bangla_input": "সব রাজ্য থেকে রাজকন্যার বিয়ের কথা আসছে",
+      "chatgaiya_reference": "হক্কল রাজ্য তুন রাজকন্যার বিয়ার হথা আইব্যু",
+      "model_output": "<extra_id_0> - Part 2",
+      "prompt_used": "translate Bangla to Chatgaiya: সব রাজ্য থেকে রাজকন্যার বিয়ের কথা আসছে..."
+    },
+    {
+      "id": 55,
+      "bangla_input": "আমি পাগল আমার ঘর বাড়ি নেই",
+      "chatgaiya_reference": "অ্যাঁই পল অ্যাঁর ঘর বাড়ি নাই",
+      "model_output": "<extra_id_0> আমি পাগল",
+      "prompt_used": "translate Bangla to Chatgaiya: আমি পাগল আমার ঘর বাড়ি নেই..."
+    },
+    {
+      "id": 56,
+      "bangla_input": "বউকে ধরে ঘুষি দিতে হবে",
+      "chatgaiya_reference": "বউরে ধরি কিলদন অইব্যু",
+      "model_output": "<extra_id_0> - - -",
+      "prompt_used": "translate Bangla to Chatgaiya: বউকে ধরে ঘুষি দিতে হবে..."
+    },
+    {
+      "id": 57,
+      "bangla_input": "কঠিন হয়েছে",
+      "chatgaiya_reference": "কোদিন হইয়্যে",
+      "model_output": "<extra_id_0> - -",
+      "prompt_used": "translate Bangla to Chatgaiya: কঠিন হয়েছে..."
+    },
+    {
+      "id": 58,
+      "bangla_input": "এটি আমাদের কাছে উৎসব",
+      "chatgaiya_reference": "ইবে অ্যাঁরার হাছে উৎসব",
+      "model_output": "<extra_id_0> - - -",
+      "prompt_used": "translate Bangla to Chatgaiya: এটি আমাদের কাছে উৎসব..."
+    },
+    {
+      "id": 59,
+      "bangla_input": "কথা বলে চুপ করে নিচে দিকে দেখে",
+      "chatgaiya_reference": "হথা কইয়্যরে চুপ গরে তলাত মিক্কে চ্যাঁই",
+      "model_output": "<extra_id_0> Chat - Chat -",
+      "prompt_used": "translate Bangla to Chatgaiya: কথা বলে চুপ করে নিচে দিকে দেখে..."
+    },
+    {
+      "id": 60,
+      "bangla_input": "রাজা একা একা একটা পিছনে যায়",
+      "chatgaiya_reference": "রাজা একলা একলা উজ্ঞো ফিছে যায়",
+      "model_output": "<extra_id_0> Chat (Chat)",
+      "prompt_used": "translate Bangla to Chatgaiya: রাজা একা একা একটা পিছনে যায়..."
+    },
+    {
+      "id": 61,
+      "bangla_input": "যত্নে লুকিয়ে লুকিয়ে কবিতা লিখে দিন পার করে",
+      "chatgaiya_reference": "যত্নেত লুয়োই লুয়োই  কবিতা লিহে দিন ফার গরে",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: যত্নে লুকিয়ে লুকিয়ে কবিতা লিখে দিন পার করে..."
+    },
+    {
+      "id": 62,
+      "bangla_input": "পশু পাখি আমরা কোথায় থাকবো",
+      "chatgaiya_reference": "পশু পাখি অ্যাঁরা হডে থাইক্কুম",
+      "model_output": "<extra_id_0> Chatgaiya Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: পশু পাখি আমরা কোথায় থাকবো..."
+    },
+    {
+      "id": 63,
+      "bangla_input": "এটি আমার মেয়ে তুই আমার মেয়ে না",
+      "chatgaiya_reference": "ইবে অ্যাঁর মাইয়্যা তুঁই অ্যাঁর মাইয়্যা ন",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: এটি আমার মেয়ে তুই আমার মেয়ে না..."
+    },
+    {
+      "id": 64,
+      "bangla_input": "সে দোষ করেছে তাকে বলেন",
+      "chatgaiya_reference": "ইতে দোষ গইজ্জে ইতারে হন",
+      "model_output": "<extra_id_0> Bangla to Chatgaiya",
+      "prompt_used": "translate Bangla to Chatgaiya: সে দোষ করেছে তাকে বলেন..."
+    }
+  ]
+}

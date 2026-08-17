@@ -1,0 +1,7 @@
+Method,BLEU,chrF,Count
+Zero-Shot B2C,0.23,2.26,64
+Zero-Shot C2B,0.4,3.38,65
+Few-Shot B2C,0.0,3.53,60
+Few-Shot C2B,0.17,3.92,60
+Dictionary B2C,0.83,8.21,64
+Dictionary C2B,0.54,4.52,65

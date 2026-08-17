@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-08-17T10:36:55.620007",
+  "techniques": [
+    "zero_shot",
+    "few_shot",
+    "dictionary_augmented"
+  ],
+  "directions": [
+    "b2c",
+    "c2b"
+  ],
+  "results": {
+    "zero": {
+      "b2c": {
+        "bleu": 0.08206907933101039,
+        "chrf": 2.015422498492759,
+        "total_pairs": 65,
+        "bleu_details": "Valid pairs: 65/65",
+        "chrf_details": "Valid pairs: 65/65"
+      },
+      "c2b": {
+        "bleu": 0.15295548057514147,
+        "chrf": 3.0014645728996205,
+        "total_pairs": 65,
+        "bleu_details": "Valid pairs: 65/65",
+        "chrf_details": "Valid pairs: 65/65"
+      }
+    },
+    "few": {
+      "b2c": {
+        "bleu": 0.0,
+        "chrf": 3.153877737023423,
+        "total_pairs": 60,
+        "bleu_details": "Valid pairs: 60/60",
+        "chrf_details": "Valid pairs: 60/60"
+      },
+      "c2b": {
+        "bleu": 0.0992371643639487,
+        "chrf": 3.4586621931140162,
+        "total_pairs": 60,
+        "bleu_details": "Valid pairs: 60/60",
+        "chrf_details": "Valid pairs: 60/60"
+      }
+    },
+    "dict": {
+      "b2c": {
+        "bleu": 0.4675779157433293,
+        "chrf": 7.2810863639792585,
+        "total_pairs": 65,
+        "bleu_details": "Valid pairs: 65/65",
+        "chrf_details": "Valid pairs: 65/65"
+      },
+      "c2b": {
+        "bleu": 0.41755555309929016,
+        "chrf": 3.982115033689492,
+        "total_pairs": 65,
+        "bleu_details": "Valid pairs: 65/65",
+        "chrf_details": "Valid pairs: 65/65"
+      }
+    }
+  }
+}

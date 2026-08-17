@@ -1,0 +1,76 @@
+
+# DAY 4 LEARNING NOTES
+## Date: 2026-08-11 22:03:50
+
+## Dictionary-Augmented Prompting
+
+### Definition:
+Dictionary-augmented prompting involves injecting word-level translations from a dictionary into the prompt to provide the model with additional lexical knowledge.
+
+### Key Learnings:
+
+1. **Dictionary Integration**:
+   - Used word-level mappings from the ChatgaiyaAlap dictionary
+   - Provided top 5 relevant word translations per sentence
+   - [Document your dictionary usage]
+
+2. **Lexical Grounding**:
+   - The dictionary gives the model specific word translations
+   - This helps with vocabulary that the model hasn't seen
+   - Trade-off: Longer prompts, potential confusion
+
+3. **Comparison with Other Techniques**:
+   - **vs Zero-Shot**: [How did dictionary help?]
+   - **vs Few-Shot**: [Which was better and why?]
+
+### Observations:
+
+**Dictionary Quality**:
+- [How accurate were the dictionary entries?]
+- [Did the dictionary help with any specific words?]
+
+**Bangla → Chatgaiya:**
+- [How did dictionary-augmented perform?]
+- [Did it improve vocabulary usage?]
+- [Any new issues introduced?]
+
+**Chatgaiya → Bangla:**
+- [How did dictionary-augmented perform?]
+- [Did it help with understanding Chatgaiya?]
+- [Any new issues introduced?]
+
+### What Worked:
+- [List successful aspects]
+- Dictionary helped with specific word translations
+- [Add your observations]
+
+### What Failed:
+- [List unsuccessful aspects]
+- Dictionary sometimes provided incorrect or irrelevant mappings
+- [Add other issues]
+
+### Trade-offs Observed:
+1. **Prompt Length**: Dictionary adds significant length
+2. **Relevance**: Not all dictionary entries are relevant
+3. **Accuracy**: Dictionary may have errors or inconsistencies
+4. **Context**: Word-level translations don't capture sentence context
+
+### Hallucinations Observed:
+- [Document any hallucinations]
+- Did the model use dictionary words incorrectly?
+- [Add specific examples]
+
+### Key Insights:
+1. Dictionary is useful for vocabulary but not grammar
+2. Combining dictionary with few-shot might be optimal
+3. [Add your insights]
+
+### Questions:
+1. How many dictionary entries is optimal?
+2. Should we filter dictionary entries by relevance?
+3. Can we combine dictionary with few-shot examples?
+4. [Add your questions]
+
+### Next Steps (Day 5):
+- Evaluation with BLEU and chrF
+- Quantitative comparison of all techniques

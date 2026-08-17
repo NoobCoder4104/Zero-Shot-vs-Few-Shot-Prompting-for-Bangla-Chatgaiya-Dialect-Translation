@@ -1,0 +1,428 @@
+{
+  "timestamp": "2026-08-16T10:55:24.579289",
+  "model": "mBART-50",
+  "technique": "zero_shot",
+  "total_pairs": 60,
+  "results": [
+    {
+      "id": 1,
+      "bangla_input": "দাঁত ভেঙ্গে ফেলবো",
+      "chatgaiya_reference": "দাঁত ভাঙি ফেলাইয়্যুম",
+      "model_output": "ব ্ যর ্ থ হবে ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 2,
+      "bangla_input": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+      "chatgaiya_reference": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+      "model_output": "He finds rounds andহাজes against them.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 3,
+      "bangla_input": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+      "chatgaiya_reference": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+      "model_output": "আনা দেবে অনেক বড় কাঁদ ্ র ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 4,
+      "bangla_input": "চুপ করে কেন বেলা কিছু বলছি না",
+      "chatgaiya_reference": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+      "model_output": "ব ্ যাপারটা হল, চুক ্ তি করেই কী?",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 6,
+      "bangla_input": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+      "chatgaiya_reference": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+      "model_output": "না দিল আমি আমার নানার কাছে যাব ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 7,
+      "bangla_input": "না জানি খেতে কেমন হবে",
+      "chatgaiya_reference": "ন জানি হাইতে ক্যান অইব্যু",
+      "model_output": "I don't know what it's going to taste like.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 8,
+      "bangla_input": "ভাত খাবো না রাগ করছি আমার মনে জ্বালা",
+      "chatgaiya_reference": "ভাত ন হাইয়্যুম গুসসা ওইয়্যুম অ্যাঁর মনত জ্বালা",
+      "model_output": "ভাবি না এসব রাগ ্ যের জন ্ য, আমার মনে হচ ্ ছে প ্ রাণী ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 9,
+      "bangla_input": "সে কোন বায়না ধরে না",
+      "chatgaiya_reference": "ইতে হোন বায়না ন ধরি",
+      "model_output": "সে ধরে কোন বায়ু নেই ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 10,
+      "bangla_input": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত",
+      "chatgaiya_reference": "ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু",
+      "model_output": "আজ মর ্ তে স ্ থির খাবার খাচ ্ ছিল ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 11,
+      "bangla_input": "গল্প লিখে বাঁচায়",
+      "chatgaiya_reference": "গফ লিহে বাঁচায়",
+      "model_output": "Wikipedia protects writing.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 12,
+      "bangla_input": "কখনো কথা বলে কখনো চুপ থাকে",
+      "chatgaiya_reference": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+      "model_output": "কখনো কথা যায়, কখনো চুক ্ তি হয় ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 13,
+      "bangla_input": "তুই কোন স্কুলে পড়",
+      "chatgaiya_reference": "তুঁই হোন স্কুলত ফর",
+      "model_output": "তো, come to any side?",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 14,
+      "bangla_input": "তুই খেয়ে ঘুমাতে শুরু কর",
+      "chatgaiya_reference": "তুঁই হাই গুমজন শুরু গর",
+      "model_output": "তো, you go to sleep.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 15,
+      "bangla_input": "বাঘ মামা শিয়ালের উপরে রাগ",
+      "chatgaiya_reference": "বাঘ মামা শিয়ালর উদ্দি গুসসা",
+      "model_output": "বাঘ মাma রাগটি উপরশিয়াল ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 16,
+      "bangla_input": "নতুন রাজা দরকার নেই আমাদের",
+      "chatgaiya_reference": "নয়া রাজা দরহার নাই অ্যাঁরার",
+      "model_output": "আমরা no longer need a new king.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 17,
+      "bangla_input": "ভাল লাগবে",
+      "chatgaiya_reference": "গম লাইব্যু",
+      "model_output": "ভাল লাগবে ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 18,
+      "bangla_input": "এতো রাতে কি কাজ আমাকে বল",
+      "chatgaiya_reference": "এদ্দুর রাইতে কি কাম অ্যাঁরে হ",
+      "model_output": "বল me what কাজ was that night",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 19,
+      "bangla_input": "তুঁই কার ছেলে",
+      "chatgaiya_reference": "তুঁই হার ফোয়া",
+      "model_output": "আপনার ছেলেটা ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 20,
+      "bangla_input": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+      "chatgaiya_reference": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+      "model_output": "আমি still have many days to finish my writing.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 21,
+      "bangla_input": "অহংকারে তোর পা মাটিতে পড়েছে না",
+      "chatgaiya_reference": "দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে",
+      "model_output": "অর ্ থাৎ, your leg hasn't পড়েছে ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 22,
+      "bangla_input": "তার উপরে আবার মিষ্টি মিষ্টি বাতাস",
+      "chatgaiya_reference": "তার উদ্দি আবার মিডে মিডে বাতাস",
+      "model_output": "মিটি আবার উপরে, মিটি বাতাস ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 23,
+      "bangla_input": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই",
+      "chatgaiya_reference": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+      "model_output": "বছর, you've missed me so much, সবাই ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 24,
+      "bangla_input": "তার গায়ের রঙ বাদামী",
+      "chatgaiya_reference": "ইতার রঙ বাদামী",
+      "model_output": "তার neighbor's color.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 25,
+      "bangla_input": "অনেক গাড়ি যায় রাস্তায় এমন করে",
+      "chatgaiya_reference": "বহুত গাড়ি যার রাস্তাত এন গরে",
+      "model_output": "অনেক cars go inland like this.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 26,
+      "bangla_input": "তীর তার পায়ের মাটিতে পড়েছে",
+      "chatgaiya_reference": "তীর ইতার ঠ্যাংঅর মেডিত ফইজ্জে",
+      "model_output": "তীরু 'র মাটিতে ভয ় ে গেছে ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 27,
+      "bangla_input": "সব লোক অনেক ভাল মনে হচ্ছে",
+      "chatgaiya_reference": "হক্কল লোক বহুত গম মনত অইলদে",
+      "model_output": "people thought everyone was okay.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 28,
+      "bangla_input": "আমি বাংলায় গান গাই",
+      "chatgaiya_reference": "অ্যাঁই বাংলত গান গাঁই",
+      "model_output": "I used to sing in Denmark.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 29,
+      "bangla_input": "সে ভাষণ দেয়া শুরু করেছে",
+      "chatgaiya_reference": "ইতে ভাষণ দন শুরু গইজ্জে",
+      "model_output": "সে সেখান থেকে ভাষণ শুরু করে ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 30,
+      "bangla_input": "রাস্তা আমার জীবন",
+      "chatgaiya_reference": "রাস্তা অ্যাঁর জীবন",
+      "model_output": "যে় ার জীবন,",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 31,
+      "bangla_input": "মার্কেটিং করে আসার পর",
+      "chatgaiya_reference": "মার্কেডিং গরে আইসসিল ফর",
+      "model_output": "শোনা প ্ রশ ্ ন করে আসার পর,",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 32,
+      "bangla_input": "সংসারে কিছু মানুষ আছে তারা সুখে থাকতে চায় না",
+      "chatgaiya_reference": "সংসারত কিসু মানুষ আছে ইতারা সুখত থাইতে ন চায়",
+      "model_output": "সংক ্ ষে কিছু people don't want to be happy,",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 33,
+      "bangla_input": "সে খাওয়া থেমে বলল",
+      "chatgaiya_reference": "ইতে হাওন থেমে হইলো",
+      "model_output": "সে খাওয়াচ ্ ছিল না ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 34,
+      "bangla_input": "৩ দিনের জন্য এসেছিস সবাই",
+      "chatgaiya_reference": "৩ দিনর লাই আইচ্চুস বেজ্ঞুন",
+      "model_output": "আমরা came three days ago, সবাই ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 35,
+      "bangla_input": "সে তো ভুলে গেল সে পাতা ধরে আছে",
+      "chatgaiya_reference": "ইতে তো ভুলে গিল ইতে পাতা ধরি আছে",
+      "model_output": "সে যে পাতাটা নিয়ে, she'sgot.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 36,
+      "bangla_input": "আমার বান্ধবি গিয়ে গল্প করে",
+      "chatgaiya_reference": "অ্যাঁর বান্ধবি গিয়্যি গফ গরে",
+      "model_output": "আমি went to church and",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 37,
+      "bangla_input": "কালকে আমি চলে যাবো",
+      "chatgaiya_reference": "হালিয়্যে অ্যাঁই চলি যাইয়্যুম",
+      "model_output": "কালে আমি চলে যাব ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 38,
+      "bangla_input": "এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে",
+      "chatgaiya_reference": "এই যে দূরে অটঁ গাছ দেহা যার",
+      "model_output": "এই forbidden plants growing far away",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 39,
+      "bangla_input": "কুকুর তাকে ঘিরে এমন করে",
+      "chatgaiya_reference": "কুত্তা ইতারে ঘিরে এন গরে",
+      "model_output": "স ্ কুলটা এমন করে ঘোরাচ ্ ছিল ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 40,
+      "bangla_input": "সে আমাকে দেখে বলল কে",
+      "chatgaiya_reference": "ইতে অ্যাঁরে চ্যাঁই হইলো কেডা",
+      "model_output": "সে আমাকে বলল who to watch ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 41,
+      "bangla_input": "রাজা রানী একটা বড় বাড়িতে থাকে",
+      "chatgaiya_reference": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+      "model_output": "রাজ ্ যের একটি বড় বাড়ি ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 42,
+      "bangla_input": "আমি চাচার সাথে একটু খাতির করার চেষ্টা করি",
+      "chatgaiya_reference": "অ্যাঁই চাচার লগে এক্কানা খাতির গরিবের চেষ্টা গরি",
+      "model_output": "আমি want to eat something with চাচার ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 43,
+      "bangla_input": "গরু চোরের ছেলে এখন মুরগি চোর হয়েছে",
+      "chatgaiya_reference": "গরু চোরের ফোয়া এহন কুরো চোর হইয়্যে",
+      "model_output": "এই গর ্ থ ছেলেটা এখন মুর ্ গিটে ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 44,
+      "bangla_input": "তাদের মা কিন্তু বড় মেয়েকে ভালোবাসে",
+      "chatgaiya_reference": "ইতারার মা কিন্তু ডঁর মাইয়্যারে ভালোবাসে",
+      "model_output": "তাদের মা সবসময় ভালবাসে her বড় মেয়ে",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 46,
+      "bangla_input": "কাক বুঝে না দুঃখ",
+      "chatgaiya_reference": "কাউয়া ন বুজে দুক",
+      "model_output": "কাটিকে বুঝতে না পারি । দুঃখ ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 47,
+      "bangla_input": "আমার রাত আমার ভোরে",
+      "chatgaiya_reference": "অ্যাঁর রাইত অ্যাঁর পইত্তে",
+      "model_output": "আমার night is at myভোরে ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 48,
+      "bangla_input": "আমাকে একটা মাছ দেবার জন্য",
+      "chatgaiya_reference": "অ্যাঁরে উজ্ঞো মাছ দিবেল লাই",
+      "model_output": "আমাকে want to buy a fish",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 49,
+      "bangla_input": "দেখা করে খবর শুনে",
+      "chatgaiya_reference": "দেহা গরে হবর শুনি",
+      "model_output": "watch the news.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 50,
+      "bangla_input": "সেই আমাদের রাজা আজকে থেকে",
+      "chatgaiya_reference": "ইতেই অ্যাঁরার রাজা আজিয়ে তুন",
+      "model_output": "সেই রাজ ্ যে আমাদের থেকে এখন ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 51,
+      "bangla_input": "আমার যা কথা ছিল বন্ধু",
+      "chatgaiya_reference": "অ্যাঁর যা হথা আইসসিল বন্ধু",
+      "model_output": "যা I was talking about,",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 52,
+      "bangla_input": "আমি যখন বলছি তখন সে আমার কাছে ঘুমাতে",
+      "chatgaiya_reference": "অ্যাঁই যেত্তে হইদ্দি তহন ইতে অ্যাঁর কাছে গুমজন",
+      "model_output": "আমি যখন বললাম, she was sleeping with me ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 54,
+      "bangla_input": "সব রাজ্য থেকে রাজকন্যার বিয়ের কথা আসছে",
+      "chatgaiya_reference": "হক্কল রাজ্য তুন রাজকন্যার বিয়ার হথা আইব্যু",
+      "model_output": "সব provinces are talking about a Rajan's wife.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 55,
+      "bangla_input": "আমি পাগল আমার ঘর বাড়ি নেই",
+      "chatgaiya_reference": "অ্যাঁই পল অ্যাঁর ঘর বাড়ি নাই",
+      "model_output": "আমি পাগল! I don't have a house.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 56,
+      "bangla_input": "বউকে ধরে ঘুষি দিতে হবে",
+      "chatgaiya_reference": "বউরে ধরি কিলদন অইব্যু",
+      "model_output": "You have to bribe somebody.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 57,
+      "bangla_input": "কঠিন হয়েছে",
+      "chatgaiya_reference": "কোদিন হইয়্যে",
+      "model_output": "কঠিন এক সময় ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 58,
+      "bangla_input": "এটি আমাদের কাছে উৎসব",
+      "chatgaiya_reference": "ইবে অ্যাঁরার হাছে উৎসব",
+      "model_output": "এটি হচ ্ ছে আমাদের কাছে একটি festival",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 59,
+      "bangla_input": "কথা বলে চুপ করে নিচে দিকে দেখে",
+      "chatgaiya_reference": "হথা কইয়্যরে চুপ গরে তলাত মিক্কে চ্যাঁই",
+      "model_output": "কথা শুরু হল না, শ ্ রোতারা একটু অবস ্ থা করছিল ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 61,
+      "bangla_input": "যত্নে লুকিয়ে লুকিয়ে কবিতা লিখে দিন পার করে",
+      "chatgaiya_reference": "যত্নেত লুয়োই লুয়োই  কবিতা লিহে দিন ফার গরে",
+      "model_output": "যত diligently she managed to write poetry every day.",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 62,
+      "bangla_input": "পশু পাখি আমরা কোথায় থাকবো",
+      "chatgaiya_reference": "পশু পাখি অ্যাঁরা হডে থাইক্কুম",
+      "model_output": "পশ ্ য অবস ্ থাটা কোথায় । ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 63,
+      "bangla_input": "এটি আমার মেয়ে তুই আমার মেয়ে না",
+      "chatgaiya_reference": "ইবে অ্যাঁর মাইয়্যা তুঁই অ্যাঁর মাইয়্যা ন",
+      "model_output": "এটি আমার মেয়ে । এটি আমার না ।",
+      "technique": "zero_shot"
+    },
+    {
+      "id": 64,
+      "bangla_input": "সে দোষ করেছে তাকে বলেন",
+      "chatgaiya_reference": "ইতে দোষ গইজ্জে ইতারে হন",
+      "model_output": "সেদোষ করেছে তাকে বলে ।",
+      "technique": "zero_shot"
+    }
+  ]
+}

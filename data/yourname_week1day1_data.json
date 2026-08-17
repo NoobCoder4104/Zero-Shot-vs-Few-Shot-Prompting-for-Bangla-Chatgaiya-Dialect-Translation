@@ -1,0 +1,72 @@
+{
+  "summary_generated_at": "2026-08-14T08:20:08.348395",
+  "dataset_info": {
+    "name": "ChatgaiyaAlap",
+    "source": "Mendeley Data",
+    "url": "https://data.mendeley.com/datasets/wtms9xbkkw/1",
+    "total_sentence_pairs": 4011,
+    "total_dictionary_entries": 0,
+    "sample_size": 65
+  },
+  "data_structure": {
+    "sentence_pairs_columns": [
+      "বাংলা",
+      "চট্টগ্রাম"
+    ],
+    "dictionary_columns": []
+  },
+  "column_mapping": {
+    "bangla_column": "বাংলা",
+    "chatgaiya_column": "চট্টগ্রাম"
+  },
+  "sampling_info": {
+    "method": "random",
+    "random_seed": 42,
+    "sample_size": 65
+  },
+  "sample_statistics": {
+    "bangla_sentence_lengths": {
+      "min": 9,
+      "max": 45,
+      "mean": 25.692307692307693,
+      "median": 25.0,
+      "std": 8.466705153354884
+    },
+    "chatgaiya_sentence_lengths": {
+      "min": 10,
+      "max": 48,
+      "mean": 28.23076923076923,
+      "median": 27.0,
+      "std": 9.694987800999982
+    }
+  },
+  "sample_preview": {
+    "first_5_samples": [
+      {
+        "বাংলা": "কারিগর ভাঙ্গা ঘরে থাকে",
+        "চট্টগ্রাম": "কারিগর ভাঙ্গা ঘরত থাহে"
+      },
+      {
+        "বাংলা": "দাঁত ভেঙ্গে ফেলবো",
+        "চট্টগ্রাম": "দাঁত ভাঙি ফেলাইয়্যুম"
+      },
+      {
+        "বাংলা": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+        "চট্টগ্রাম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+      },
+      {
+        "বাংলা": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+        "চট্টগ্রাম": "আনা দি ডঁর কাট্টল কিনি দিব্যু"
+      },
+      {
+        "বাংলা": "চুপ করে কেন বেলা কিছু বলছি না",
+        "চট্টগ্রাম": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+      }
+    ]
+  },
+  "model_info": {
+    "model_name": "google/mt5-small",
+    "model_type": "MT5ForConditionalGeneration",
+    "framework": "HuggingFace Transformers"
+  }
+}

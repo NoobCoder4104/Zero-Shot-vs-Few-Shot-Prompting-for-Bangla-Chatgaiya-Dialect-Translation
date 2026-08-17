@@ -1,0 +1,7 @@
+Technique,Direction,BLEU,chrF,Pairs,BLEU Details
+Zero,B→C,0.08,2.02,65,Valid pairs: 65/65
+Zero,C→B,0.15,3.00,65,Valid pairs: 65/65
+Few,B→C,0.00,3.15,60,Valid pairs: 60/60
+Few,C→B,0.10,3.46,60,Valid pairs: 60/60
+Dict,B→C,0.47,7.28,65,Valid pairs: 65/65
+Dict,C→B,0.42,3.98,65,Valid pairs: 65/65

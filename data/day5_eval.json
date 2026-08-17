@@ -1,0 +1,66 @@
+{
+  "timestamp": "2026-08-11T22:11:00.245709",
+  "techniques_evaluated": [
+    "zero_shot",
+    "few_shot",
+    "dictionary_augmented"
+  ],
+  "directions": [
+    "b2c",
+    "c2b"
+  ],
+  "metrics": [
+    "bleu",
+    "chrf"
+  ],
+  "results": {
+    "zero_shot": {
+      "b2c": {
+        "bleu": 0.10408463209190401,
+        "chrf": 0.0,
+        "avg_sentence_bleu": 0.0011576638843633195,
+        "std_sentence_bleu": 0.0071775579715609465,
+        "total_pairs": 65
+      },
+      "c2b": {
+        "bleu": 0.11725474657803968,
+        "chrf": 0.0,
+        "avg_sentence_bleu": 0.000494879835269585,
+        "std_sentence_bleu": 0.0024544789946221984,
+        "total_pairs": 65
+      }
+    },
+    "few_shot": {
+      "b2c": {
+        "bleu": 0.0,
+        "chrf": 0.0,
+        "avg_sentence_bleu": 0.0,
+        "std_sentence_bleu": 0.0,
+        "total_pairs": 60
+      },
+      "c2b": {
+        "bleu": 0.08528343755223836,
+        "chrf": 0.0,
+        "avg_sentence_bleu": 0.0002562842829663395,
+        "std_sentence_bleu": 0.0019685569303524537,
+        "total_pairs": 60
+      }
+    },
+    "dictionary_augmented": {
+      "b2c": {
+        "bleu": 0.3453650450260903,
+        "chrf": 0.0,
+        "avg_sentence_bleu": 0.015839369710243283,
+        "std_sentence_bleu": 0.03201839707907176,
+        "total_pairs": 65
+      },
+      "c2b": {
+        "bleu": 0.14067031321928147,
+        "chrf": 0.0,
+        "avg_sentence_bleu": 0.007292337346205371,
+        "std_sentence_bleu": 0.01837259935687937,
+        "total_pairs": 65
+      }
+    }
+  }
+}

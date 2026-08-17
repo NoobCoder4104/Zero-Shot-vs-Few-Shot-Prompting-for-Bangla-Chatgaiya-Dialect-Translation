@@ -1,0 +1,40 @@
+
+# DAY 4 ISSUE LOG
+## Date: 2026-08-11 22:03:50
+
+## Dictionary-Augmented Prompting Issues
+
+### Errors Encountered:
+1. [List any errors]
+2. [Dictionary lookup errors, etc.]
+
+### Confusions:
+1. How to select the most relevant dictionary entries?
+2. Should we use exact matches or fuzzy matching?
+3. Does adding dictionary entries confuse the model?
+4. [Add your confusions]
+
+### Assumptions:
+1. The dictionary is accurate and complete
+2. Word-level translations are useful for sentence-level translation
+3. The model can effectively use the dictionary context
+
+### Observations:
+1. **Dictionary Coverage**:
+   - How many words in the text were found in the dictionary?
+   - [Document coverage stats]
+
+2. **Relevance Issues**:
+   - Some dictionary entries may not be relevant
+   - Ambiguous words have multiple translations
+   - [Add observations]
+
+3. **Prompt Length Trade-off**:
+   - Dictionary prompts are significantly longer
+   - May exceed context length limits
+   - [Document length issues]
+
+### Unresolved Issues:
+1. How to handle words not in the dictionary?
+2. How to choose which mappings to include?
+3. [List unresolved issues]

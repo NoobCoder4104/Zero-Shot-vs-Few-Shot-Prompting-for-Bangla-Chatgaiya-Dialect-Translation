@@ -1,0 +1,69 @@
+
+# DAY 3 LEARNING NOTES
+## Date: 2026-08-15 10:38:48
+
+## Few-Shot Prompting
+
+### Definition:
+Few-shot prompting involves providing the model with examples of the task in the prompt, allowing it to learn the pattern from these examples (in-context learning).
+
+### Key Learnings:
+
+1. **Example Selection**:
+   - Selected 5 representative examples
+   - Examples should cover different sentence types
+   - [Document your selection strategy]
+
+2. **Prompt Design**:
+   - Structure: Instruction → Examples → Target sentence
+   - Clear formatting helps the model understand the pattern
+   - Consistent format across examples is important
+
+3. **Comparison with Zero-Shot**:
+   - Few-shot provides the model with:
+     - Dialect-specific vocabulary
+     - Grammar patterns
+     - Translation style
+   - The model can learn from examples contextually
+
+### Observations:
+
+**Bangla → Chatgaiya:**
+- [Did few-shot improve quality? Why?]
+- [What changed compared to zero-shot?]
+- [Specific improvements or new issues]
+
+**Chatgaiya → Bangla:**
+- [Did few-shot improve quality? Why?]
+- [What changed compared to zero-shot?]
+- [Specific improvements or new issues]
+
+### What Worked:
+- [List successful aspects]
+- The examples helped the model understand Chatgaiya patterns
+
+### What Failed:
+- [List unsuccessful aspects]
+- Model sometimes still outputs standard Bangla
+- [Add other issues]
+
+### Hallucinations Observed:
+- [Document any hallucinations]
+- Did the model invent words?
+- Did it copy from examples incorrectly?
+
+### Key Insights for Future:
+1. More examples might improve performance
+2. Example quality matters more than quantity
+3. The direction difference persists/improves
+4. [Add your insights]
+
+### Questions:
+1. How many examples is optimal?
+2. Does example order matter?
+3. Why does few-shot help/not help this dialect?
+4. [Add your questions]
+
+### Next Steps (Day 4):
+- Dictionary-augmented prompting
+- Use word-level translations as additional context

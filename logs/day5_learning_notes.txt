@@ -1,0 +1,82 @@
+
+# DAY 5 LEARNING NOTES
+## Date: 2026-08-11 22:11:00
+
+## Evaluation with BLEU and chrF
+
+### Understanding the Metrics:
+
+1. **BLEU (Bilingual Evaluation Understudy)**:
+   - Measures n-gram overlap with reference translations
+   - Range: 0-100 (higher is better)
+   - Pros: Standard metric, widely used
+   - Cons: Punishes variations, doesn't handle synonyms well
+   - Common interpretation:
+     - 40-60: Good translation
+     - 20-40: Understandable but flawed
+     - <20: Poor translation
+
+2. **chrF (Character F-score)**:
+   - Measures character n-gram overlap
+   - Range: 0-100 (higher is better)
+   - Pros: More forgiving for morphologically rich languages
+   - Cons: Less common, doesn't capture word-level meaning
+   - Better for:
+     - Morphologically rich languages
+     - Low-resource languages
+     - When word segmentation is difficult
+
+### Our Results:
+
+**BLEU Scores**:
+- Zero-Shot B2C: 0.10
+- Zero-Shot C2B: 0.12
+- Few-Shot B2C: 0.00
+- Few-Shot C2B: 0.09
+- Dictionary B2C: 0.35
+- Dictionary C2B: 0.14
+
+**chrF Scores**:
+- Zero-Shot B2C: 0.00
+- Zero-Shot C2B: 0.00
+- Few-Shot B2C: 0.00
+- Few-Shot C2B: 0.00
+- Dictionary B2C: 0.00
+- Dictionary C2B: 0.00
+
+### Key Insights:
+
+1. **Which technique worked best?**
+   - [Add your analysis based on the results]
+   - dict_b2c performed best for B2C
+   - dict_c2b performed best for C2B
+
+2. **Which direction was harder?**
+   - [Analyze based on scores]
+   - B2C average: 0.15
+   - C2B average: 0.11
+
+3. **Why did certain techniques work better?**
+   - [Provide reasoning]
+   - Few-shot helped because [your reasoning]
+   - Dictionary helped/didn't help because [your reasoning]
+
+4. **BLEU vs chrF differences**:
+   - chrF scores are generally [higher/lower] than BLEU
+   - This suggests [your interpretation]
+
+### Consistency Analysis:
+- The variance in sentence-level scores indicates [your analysis]
+- Some sentences scored much higher/lower because [your analysis]
+
+### Limitations:
+1. Small test set (65 sentences)
+2. Single run per technique
+3. Model limitations (mT5-small)
+4. [Add other limitations]
+
+### Recommendations:
+Based on our results, we recommend:
+1. [Best technique for B2C]
+2. [Best technique for C2B]
+3. [General recommendations]

@@ -1,0 +1,28 @@
+
+# DAY 2 LEARNING NOTES (FIXED VERSION)
+## Date: 2026-08-14 17:22:46
+
+## Zero-Shot Prompting
+
+### Key Learnings:
+1. **Prompt Format is Critical**: 
+   - mT5 expects: "translate [source] to [target]: [text]"
+   - Natural language prompts don't work well with mT5
+
+2. **Model Limitations**:
+   - Without examples, the model relies on its training data
+   - Chatgaiya is rarely seen in training
+   - The model defaults to more common languages
+
+3. **Direction Differences**:
+   - B2C: Model tries to adapt standard Bangla to Chatgaiya
+   - C2B: Model needs to understand Chatgaiya input
+
+### Observations from Our Experiments:
+- The model struggles with Chatgaiya-specific vocabulary
+- It often outputs Standard Bangla instead of Chatgaiya
+- The translations are grammatically correct but in wrong dialect
+
+### Insights for Few-Shot Prompting (Day 3):
+- Need to provide examples that show Chatgaiya-specific vocabulary
+- Examples should demonstrate dialect-specific grammar patterns

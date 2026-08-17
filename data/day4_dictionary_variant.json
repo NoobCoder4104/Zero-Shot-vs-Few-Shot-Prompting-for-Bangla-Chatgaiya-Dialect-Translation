@@ -1,0 +1,1833 @@
+{
+  "timestamp": "2026-08-11T22:03:49.982701",
+  "technique": "dictionary_augmented",
+  "dictionary_info": {
+    "total_entries": 65,
+    "bangla_column": "বাংলা",
+    "chatgaiya_column": "চট্টগ্রাম"
+  },
+  "bangla_to_chatgaiya": {
+    "total_pairs": 65,
+    "results": [
+      {
+        "id": 0,
+        "bangla_input": "কারিগর ভাঙ্গা ঘরে থাকে",
+        "chatgaiya_reference": "কারিগর ভাঙ্গা ঘরত থাহে",
+        "model_output": "<extra_id_0> থাহে",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "গর": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ঙ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  গর → কারিগর ভাঙ্গা ঘরত থাহে\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n  ঙ → কারিগর ভাঙ্গা ঘরত থাহে\n\nUse..."
+      },
+      {
+        "id": 1,
+        "bangla_input": "দাঁত ভেঙ্গে ফেলবো",
+        "chatgaiya_reference": "দাঁত ভাঙি ফেলাইয়্যুম",
+        "model_output": "<extra_id_0> ভাঙি ফেলবো",
+        "dictionary_mappings": {
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ঙ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "গ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n  ঙ → কারিগর ভাঙ্গা ঘরত থাহে\n  গ → কারিগর ভাঙ্গা ঘরত থাহে\n\nUse thes..."
+      },
+      {
+        "id": 2,
+        "bangla_input": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+        "chatgaiya_reference": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+        "model_output": "<extra_id_0> করে তার সামনে হাজির করে",
+        "dictionary_mappings": {
+          "গ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "মক": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  গ → কারিগর ভাঙ্গা ঘরত থাহে\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  মক → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সাম..."
+      },
+      {
+        "id": 3,
+        "bangla_input": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+        "chatgaiya_reference": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+        "model_output": "<extra_id_0> কিনে দেবে।",
+        "dictionary_mappings": {
+          "আন": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+          "বড়": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আন → আনা দি ডঁর কাট্টল কিনি দিব্যু\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  য় → আনা দি ডঁর কাট্টল কিনি দিব্যু\n  বড় → আনা দি ডঁর কাট্টল কিনি দিব্যু\n  ক → কারিগর ..."
+      },
+      {
+        "id": 4,
+        "bangla_input": "চুপ করে কেন বেলা কিছু বলছি না",
+        "chatgaiya_reference": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+        "model_output": "<extra_id_0> করা যায় না.",
+        "dictionary_mappings": {
+          "চ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "কর": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  চ → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  প → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  কর → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ক → কারিগর ভ..."
+      },
+      {
+        "id": 5,
+        "bangla_input": "তাহলে ভাত কম খাবো",
+        "chatgaiya_reference": "তঁইলে ভাত হম হাইয়্যুম",
+        "model_output": "<extra_id_0> ভাত কম খাবো",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "হল": "তঁইলে ভাত হম হাইয়্যুম",
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "কম": "তঁইলে ভাত হম হাইয়্যুম",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  হল → তঁইলে ভাত হম হাইয়্যুম\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n  কম → তঁইলে ভাত হম হাইয়্যুম\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার..."
+      },
+      {
+        "id": 6,
+        "bangla_input": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+        "chatgaiya_reference": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+        "model_output": "<extra_id_0> ন দিলে আমি আমার নানার কাছে যাবো",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ই": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ই → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  দ → দাঁত ভাঙি ফে..."
+      },
+      {
+        "id": 7,
+        "bangla_input": "না জানি খেতে কেমন হবে",
+        "chatgaiya_reference": "ন জানি হাইতে ক্যান অইব্যু",
+        "model_output": "<extra_id_0>:",
+        "dictionary_mappings": {
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  জ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হ..."
+      },
+      {
+        "id": 8,
+        "bangla_input": "ভাত খাবো না রাগ করছি আমার মনে জ্বালা",
+        "chatgaiya_reference": "ভাত ন হাইয়্যুম গুসসা ওইয়্যুম অ্যাঁর মনত জ্বালা",
+        "model_output": "<extra_id_0> করছি না।",
+        "dictionary_mappings": {
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ব": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ব → দাঁত ভাঙি ফেলাইয়্যুম\n  ন → গোলামরে ..."
+      },
+      {
+        "id": 9,
+        "bangla_input": "সে কোন বায়না ধরে না",
+        "chatgaiya_reference": "ইতে হোন বায়না ন ধরি",
+        "model_output": "<extra_id_0> ন ধরি",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ব": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "য়ন": "ইতে হোন বায়না ন ধরি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ব → দাঁত ভাঙি..."
+      },
+      {
+        "id": 10,
+        "bangla_input": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত",
+        "chatgaiya_reference": "ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু",
+        "model_output": "<extra_id_0> করে যেত",
+        "dictionary_mappings": {
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "রত": "ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "মন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  প → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  রত → ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  ন → গোলামরে তোঁয়াইন বাইর গরে ই..."
+      },
+      {
+        "id": 11,
+        "bangla_input": "গল্প লিখে বাঁচায়",
+        "chatgaiya_reference": "গফ লিহে বাঁচায়",
+        "model_output": "<extra_id_0> বাঁচায়",
+        "dictionary_mappings": {
+          "গল": "গফ লিহে বাঁচায়",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ব": "দাঁত ভাঙি ফেলাইয়্যুম"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  গল → গফ লিহে বাঁচায়\n  প → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ব → দ..."
+      },
+      {
+        "id": 12,
+        "bangla_input": "কখনো কথা বলে কখনো চুপ থাকে",
+        "chatgaiya_reference": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+        "model_output": "<extra_id_0> কথা বলে কখনো চুপ থাকে",
+        "dictionary_mappings": {
+          "কখন": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+          "কথ": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+          "বল": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "চ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  কখন → হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে \n  কথ → হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে \n  বল → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  চ → চুপ গরে কিল..."
+      },
+      {
+        "id": 13,
+        "bangla_input": "তুই কোন স্কুলে পড়",
+        "chatgaiya_reference": "তুঁই হোন স্কুলত ফর",
+        "model_output": "<extra_id_0> কোন স্কুলে পড়",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ই": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ই → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে..."
+      },
+      {
+        "id": 14,
+        "bangla_input": "তুই খেয়ে ঘুমাতে শুরু কর",
+        "chatgaiya_reference": "তুঁই হাই গুমজন শুরু গর",
+        "model_output": "<extra_id_0> কর Chatgaiya",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ই": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+          "ঘ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ই → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  য় → আনা দি ডঁর ক..."
+      },
+      {
+        "id": 15,
+        "bangla_input": "বাঘ মামা শিয়ালের উপরে রাগ",
+        "chatgaiya_reference": "বাঘ মামা শিয়ালর উদ্দি গুসসা",
+        "model_output": "<extra_id_0> :",
+        "dictionary_mappings": {
+          "ব": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ঘ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "শ": "ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ব → দাঁত ভাঙি ফেলাইয়্যুম\n  ঘ → কারিগর ভাঙ্গা ঘরত থাহে\n  ম → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  শ → ফত্তিন মন্দিরত শেঠজি হানা দান গরে য..."
+      },
+      {
+        "id": 16,
+        "bangla_input": "নতুন রাজা দরকার নেই আমাদের",
+        "chatgaiya_reference": "নয়া রাজা দরহার নাই অ্যাঁরার",
+        "model_output": "<extra_id_0> নেই আমাদের",
+        "dictionary_mappings": {
+          "নত": "নয়া রাজা দরহার নাই অ্যাঁরার",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "দরক": "নয়া রাজা দরহার নাই অ্যাঁরার"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  নত → নয়া রাজা দরহার নাই অ্যাঁরার\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  জ → গোলামরে তোঁয়াইন বাইর গরে ই..."
+      },
+      {
+        "id": 17,
+        "bangla_input": "ভাল লাগবে",
+        "chatgaiya_reference": "গম লাইব্যু",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "গব": "গম লাইব্যু"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  গব → গম লাইব্যু\n\nUse these dictionary translations to help with the translation.\n\nStandard B..."
+      },
+      {
+        "id": 18,
+        "bangla_input": "এতো রাতে কি কাজ আমাকে বল",
+        "chatgaiya_reference": "এদ্দুর রাইতে কি কাম অ্যাঁরে হ",
+        "model_output": "<extra_id_0>:",
+        "dictionary_mappings": {
+          "এত": "এদ্দুর রাইতে কি কাম অ্যাঁরে হ",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  এত → এদ্দুর রাইতে কি কাম অ্যাঁরে হ\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  জ → গোলামরে তোঁয়াইন বাইর ..."
+      },
+      {
+        "id": 19,
+        "bangla_input": "তুঁই কার ছেলে",
+        "chatgaiya_reference": "তুঁই হার ফোয়া",
+        "model_output": "<extra_id_0> ন হইদ্দি",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ই": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ই → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ছ → চুপ গরে..."
+      },
+      {
+        "id": 20,
+        "bangla_input": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+        "chatgaiya_reference": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+        "model_output": "<extra_id_0> শেষ করতে এহন",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "পড়": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামন..."
+      },
+      {
+        "id": 21,
+        "bangla_input": "অহংকারে তোর পা মাটিতে পড়েছে না",
+        "chatgaiya_reference": "দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "অহ": "দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অহ → দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  প → চুপ গরে কিল্লাই বেল..."
+      },
+      {
+        "id": 22,
+        "bangla_input": "তার উপরে আবার মিষ্টি মিষ্টি বাতাস",
+        "chatgaiya_reference": "তার উদ্দি আবার মিডে মিডে বাতাস",
+        "model_output": "<extra_id_0> বাতাস",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "উপর": "বাঘ মামা শিয়ালর উদ্দি গুসসা",
+          "আব": "তার উদ্দি আবার মিডে মিডে বাতাস",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  উপর → বাঘ মামা শিয়ালর উদ্দি গুসসা\n  আব → তার উদ্দি আবার মিডে মিডে বাতাস\n  ম → গোলামরে তোঁয়া..."
+      },
+      {
+        "id": 23,
+        "bangla_input": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই",
+        "chatgaiya_reference": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "বছর": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+          "আপন": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  বছর → বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে\n  আপন → বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  আম → তুঁই ন দ..."
+      },
+      {
+        "id": 24,
+        "bangla_input": "তার গায়ের রঙ বাদামী",
+        "chatgaiya_reference": "ইতার রঙ বাদামী",
+        "model_output": "<extra_id_0> বাদামী",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "গ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "য": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "রঙ": "ইতার রঙ বাদামী"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  গ → কারিগর ভাঙ্গা ঘরত থাহে\n  য → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  রঙ → ইতার র..."
+      },
+      {
+        "id": 25,
+        "bangla_input": "অনেক গাড়ি যায় রাস্তায় এমন করে",
+        "chatgaiya_reference": "বহুত গাড়ি যার রাস্তাত এন গরে",
+        "model_output": "<extra_id_0> করে Chatgaiya",
+        "dictionary_mappings": {
+          "অন": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "গ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ড়": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+          "য": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অন → অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  গ → কারিগর ভাঙ্গা ঘরত থাহে\n  ড় → আনা দি ডঁর কাট্টল কিনি দিব্যু\n  য ..."
+      },
+      {
+        "id": 26,
+        "bangla_input": "তীর তার পায়ের মাটিতে পড়েছে",
+        "chatgaiya_reference": "তীর ইতার ঠ্যাংঅর মেডিত ফইজ্জে",
+        "model_output": "<extra_id_0>:",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  প → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  য় → আনা দি ডঁর কাট্টল কিনি দিব্যু\n  ম → গোলামরে তোঁ..."
+      },
+      {
+        "id": 27,
+        "bangla_input": "সব লোক অনেক ভাল মনে হচ্ছে",
+        "chatgaiya_reference": "হক্কল লোক বহুত গম মনত অইলদে",
+        "model_output": "<extra_id_0> লোক অনেক ভাল",
+        "dictionary_mappings": {
+          "সব": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "অন": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  সব → বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  অন → অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহু..."
+      },
+      {
+        "id": 28,
+        "bangla_input": "আমি বাংলায় গান গাই",
+        "chatgaiya_reference": "অ্যাঁই বাংলত গান গাঁই",
+        "model_output": "<extra_id_0> বাংলায় গান গাই",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "ব": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+          "গ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  ব → দাঁত ভাঙি ফেলাইয়্যুম\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  য় → আনা দি ডঁর কাট্টল কিনি দিব্যু\n  গ → ক..."
+      },
+      {
+        "id": 29,
+        "bangla_input": "সে ভাষণ দেয়া শুরু করেছে",
+        "chatgaiya_reference": "ইতে ভাষণ দন শুরু গইজ্জে",
+        "model_output": "<extra_id_0> করেছে Chatgaiya",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ষণ": "ইতে ভাষণ দন শুরু গইজ্জে",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n  ষণ → ইতে ভাষণ দন শুরু গইজ্জে\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  য় → আনা ..."
+      },
+      {
+        "id": 30,
+        "bangla_input": "রাস্তা আমার জীবন",
+        "chatgaiya_reference": "রাস্তা অ্যাঁর জীবন",
+        "model_output": "<extra_id_0> dictionary",
+        "dictionary_mappings": {
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হা..."
+      },
+      {
+        "id": 31,
+        "bangla_input": "মার্কেটিং করে আসার পর",
+        "chatgaiya_reference": "মার্কেডিং গরে আইসসিল ফর",
+        "model_output": "<extra_id_0>:",
+        "dictionary_mappings": {
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ট": "দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে",
+          "কর": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ম → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  ট → দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে\n..."
+      },
+      {
+        "id": 32,
+        "bangla_input": "সংসারে কিছু মানুষ আছে তারা সুখে থাকতে চায় না",
+        "chatgaiya_reference": "সংসারত কিসু মানুষ আছে ইতারা সুখত থাইতে ন চায়",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  ছ → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দ..."
+      },
+      {
+        "id": 33,
+        "bangla_input": "সে খাওয়া থেমে বলল",
+        "chatgaiya_reference": "ইতে হাওন থেমে হইলো",
+        "model_output": "<extra_id_0> বলল Chatgaiya",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ওয়": "ইতে হাওন থেমে হইলো",
+          "থ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ওয় → ইতে হাওন থেমে হইলো\n  থ → কারিগর ভাঙ্গ..."
+      },
+      {
+        "id": 34,
+        "bangla_input": "৩ দিনের জন্য এসেছিস সবাই",
+        "chatgaiya_reference": "৩ দিনর লাই আইচ্চুস বেজ্ঞুন",
+        "model_output": "<extra_id_0> নিয়ে এসেছিস সবাই",
+        "dictionary_mappings": {
+          "৩": "৩ দিনর লাই আইচ্চুস বেজ্ঞুন",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "জন": "৩ দিনর লাই আইচ্চুস বেজ্ঞুন"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ৩ → ৩ দিনর লাই আইচ্চুস বেজ্ঞুন\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  জন → ৩..."
+      },
+      {
+        "id": 35,
+        "bangla_input": "সে তো ভুলে গেল সে পাতা ধরে আছে",
+        "chatgaiya_reference": "ইতে তো ভুলে গিল ইতে পাতা ধরি আছে",
+        "model_output": "<extra_id_0>:",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "গ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  গ → কারিগর ভ..."
+      },
+      {
+        "id": 36,
+        "bangla_input": "আমার বান্ধবি গিয়ে গল্প করে",
+        "chatgaiya_reference": "অ্যাঁর বান্ধবি গিয়্যি গফ গরে",
+        "model_output": "<extra_id_0> করে গল্প করে",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ব": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ধব": "অ্যাঁর বান্ধবি গিয়্যি গফ গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ব → দাঁত ভাঙি ফেলাইয়্যুম\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামন..."
+      },
+      {
+        "id": 37,
+        "bangla_input": "কালকে আমি চলে যাবো",
+        "chatgaiya_reference": "হালিয়্যে অ্যাঁই চলি যাইয়্যুম",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "লক": "হালিয়্যে অ্যাঁই চলি যাইয়্যুম",
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "চল": "হালিয়্যে অ্যাঁই চলি যাইয়্যুম",
+          "য": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  লক → হালিয়্যে অ্যাঁই চলি যাইয়্যুম\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  চল → হালিয়্যে অ্যাঁই চলি যাইয়্..."
+      },
+      {
+        "id": 38,
+        "bangla_input": "এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে",
+        "chatgaiya_reference": "এই যে দূরে অটঁ গাছ দেহা যার",
+        "model_output": "<extra_id_0> দেখা যাচ্ছে।",
+        "dictionary_mappings": {
+          "এই": "এই যে দূরে অটঁ গাছ দেহা যার",
+          "য": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "অশ": "এই যে দূরে অটঁ গাছ দেহা যার"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  এই → এই যে দূরে অটঁ গাছ দেহা যার\n  য → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  অশ → ..."
+      },
+      {
+        "id": 39,
+        "bangla_input": "কুকুর তাকে ঘিরে এমন করে",
+        "chatgaiya_reference": "কুত্তা ইতারে ঘিরে এন গরে",
+        "model_output": "<extra_id_0> ।",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ঘ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "এমন": "বহুত গাড়ি যার রাস্তাত এন গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ঘ → কারিগর ভাঙ্গা ঘরত থাহে\n  এমন → বহুত গাড়ি যার রাস্তাত এন গরে..."
+      },
+      {
+        "id": 40,
+        "bangla_input": "সে আমাকে দেখে বলল কে",
+        "chatgaiya_reference": "ইতে অ্যাঁরে চ্যাঁই হইলো কেডা",
+        "model_output": "<extra_id_0> বলল কে",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  দ → দাঁত ভাঙি..."
+      },
+      {
+        "id": 41,
+        "bangla_input": "রাজা রানী একটা বড় বাড়িতে থাকে",
+        "chatgaiya_reference": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+        "model_output": "<extra_id_0> থাহে",
+        "dictionary_mappings": {
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "একট": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+          "বড়": "আনা দি ডঁর কাট্টল কিনি দিব্যু"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  জ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  একট → রাজা রা..."
+      },
+      {
+        "id": 42,
+        "bangla_input": "আমি চাচার সাথে একটু খাতির করার চেষ্টা করি",
+        "chatgaiya_reference": "অ্যাঁই চাচার লগে এক্কানা খাতির গরিবের চেষ্টা গরি",
+        "model_output": "<extra_id_0> করতে পারে।",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "চ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "থ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  চ → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  স → গোলামরে তোঁয়াইন বাইর..."
+      },
+      {
+        "id": 43,
+        "bangla_input": "গরু চোরের ছেলে এখন মুরগি চোর হয়েছে",
+        "chatgaiya_reference": "গরু চোরের ফোয়া এহন কুরো চোর হইয়্যে",
+        "model_output": "<extra_id_0>:",
+        "dictionary_mappings": {
+          "গর": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "চ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  গর → কারিগর ভাঙ্গা ঘরত থাহে\n  চ → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ছ → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  ল → দাঁ..."
+      },
+      {
+        "id": 44,
+        "bangla_input": "তাদের মা কিন্তু বড় মেয়েকে ভালোবাসে",
+        "chatgaiya_reference": "ইতারার মা কিন্তু ডঁর মাইয়্যারে ভালোবাসে",
+        "model_output": "<extra_id_0> নেই।",
+        "dictionary_mappings": {
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ম → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ক → কারিগর ভ..."
+      },
+      {
+        "id": 45,
+        "bangla_input": "জমিদার আমরা জমিদার",
+        "chatgaiya_reference": "জমিদার অ্যাঁরা জমিদার",
+        "model_output": "<extra_id_0> আমরা জমিদার",
+        "dictionary_mappings": {
+          "জম": "জমিদার অ্যাঁরা জমিদার",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "আমর": "জমিদার অ্যাঁরা জমিদার"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  জম → জমিদার অ্যাঁরা জমিদার\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  আমর → জমিদার অ্যাঁরা জমিদার\n\nUse these dictionary translations ..."
+      },
+      {
+        "id": 46,
+        "bangla_input": "কাক বুঝে না দুঃখ",
+        "chatgaiya_reference": "কাউয়া ন বুজে দুক",
+        "model_output": "<extra_id_0> :",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ব": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ঝ": "কাউয়া ন বুজে দুক",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  ব → দাঁত ভাঙি ফেলাইয়্যুম\n  ঝ → কাউয়া ন বুজে দুক\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  দ → দাঁত ভাঙি ফে..."
+      },
+      {
+        "id": 47,
+        "bangla_input": "আমার রাত আমার ভোরে",
+        "chatgaiya_reference": "অ্যাঁর রাইত অ্যাঁর পইত্তে",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ত": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ভ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ত → দাঁত ভাঙি ফেলাইয়্যুম\n  ভ → কারিগর ভাঙ্গা ঘরত থাহে\n\nUse these d..."
+      },
+      {
+        "id": 48,
+        "bangla_input": "আমাকে একটা মাছ দেবার জন্য",
+        "chatgaiya_reference": "অ্যাঁরে উজ্ঞো মাছ দিবেল লাই",
+        "model_output": "<extra_id_0> একটা মাছ দেবার জন্য",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "একট": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  একট → রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে\n  ম → গোলামরে তোঁয়াইন বাইর গ..."
+      },
+      {
+        "id": 49,
+        "bangla_input": "দেখা করে খবর শুনে",
+        "chatgaiya_reference": "দেহা গরে হবর শুনি",
+        "model_output": "<extra_id_0> শুনে Chatgaiya",
+        "dictionary_mappings": {
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "কর": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "খবর": "দেহা গরে হবর শুনি",
+          "শ": "ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  কর → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  খবর → দেহা গরে..."
+      },
+      {
+        "id": 50,
+        "bangla_input": "সেই আমাদের রাজা আজকে থেকে",
+        "chatgaiya_reference": "ইতেই অ্যাঁরার রাজা আজিয়ে তুন",
+        "model_output": "<extra_id_0> বাংলার বাংলার বাংলা",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ই": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ই → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে য..."
+      },
+      {
+        "id": 51,
+        "bangla_input": "আমার যা কথা ছিল বন্ধু",
+        "chatgaiya_reference": "অ্যাঁর যা হথা আইসসিল বন্ধু",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "য": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "কথ": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  য → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  কথ → হনঅত্তে হ..."
+      },
+      {
+        "id": 52,
+        "bangla_input": "আমি যখন বলছি তখন সে আমার কাছে ঘুমাতে",
+        "chatgaiya_reference": "অ্যাঁই যেত্তে হইদ্দি তহন ইতে অ্যাঁর কাছে গুমজন",
+        "model_output": "<extra_id_0> ন ন ন ন",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "যখন": "অ্যাঁই যেত্তে হইদ্দি তহন ইতে অ্যাঁর কাছে গুমজন",
+          "বলছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "তখন": "অ্যাঁই যেত্তে হইদ্দি তহন ইতে অ্যাঁর কাছে গুমজন",
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  যখন → অ্যাঁই যেত্তে হইদ্দি তহন ইতে অ্যাঁর কাছে গুমজন\n  বলছ → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি..."
+      },
+      {
+        "id": 53,
+        "bangla_input": "ও এখন কিছু করে না",
+        "chatgaiya_reference": "ইতে এহন কিসু ন গরে",
+        "model_output": "<extra_id_0> কিছু করে না",
+        "dictionary_mappings": {
+          "ও": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+          "এখন": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "কর": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ও → অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি\n  এখন → অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি\n  ক → কারিগর ভাঙ্গা ঘরত থাহে\n  ছ → চুপ গরে কিল..."
+      },
+      {
+        "id": 54,
+        "bangla_input": "সব রাজ্য থেকে রাজকন্যার বিয়ের কথা আসছে",
+        "chatgaiya_reference": "হক্কল রাজ্য তুন রাজকন্যার বিয়ার হথা আইব্যু",
+        "model_output": "<extra_id_0> বাংলায়",
+        "dictionary_mappings": {
+          "সব": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "য": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "থ": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  সব → বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  জ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  য → তুঁই ন দি..."
+      },
+      {
+        "id": 55,
+        "bangla_input": "আমি পাগল আমার ঘর বাড়ি নেই",
+        "chatgaiya_reference": "অ্যাঁই পল অ্যাঁর ঘর বাড়ি নাই",
+        "model_output": "<extra_id_0> নেই",
+        "dictionary_mappings": {
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "গল": "গফ লিহে বাঁচায়",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ঘর": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  প → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  গল → গফ লিহে বাঁচায়\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ঘর ..."
+      },
+      {
+        "id": 56,
+        "bangla_input": "বউকে ধরে ঘুষি দিতে হবে",
+        "chatgaiya_reference": "বউরে ধরি কিলদন অইব্যু",
+        "model_output": "<extra_id_0> করে ঘুষি দিতে হবে।",
+        "dictionary_mappings": {
+          "বউক": "বউরে ধরি কিলদন অইব্যু",
+          "ধর": "ইতে হোন বায়না ন ধরি",
+          "ঘ": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ষ": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  বউক → বউরে ধরি কিলদন অইব্যু\n  ধর → ইতে হোন বায়না ন ধরি\n  ঘ → কারিগর ভাঙ্গা ঘরত থাহে\n  ষ → অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি\n  দ → দাঁত ভা..."
+      },
+      {
+        "id": 57,
+        "bangla_input": "কঠিন হয়েছে",
+        "chatgaiya_reference": "কোদিন হইয়্যে",
+        "model_output": "<extra_id_0> কঠিন হয়েছে",
+        "dictionary_mappings": {
+          "কঠ": "কোদিন হইয়্যে",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "হয়": "গরু চোরের ফোয়া এহন কুরো চোর হইয়্যে",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  কঠ → কোদিন হইয়্যে\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  হয় → গরু চোরের ফোয়া এহন কুরো চোর হইয়্যে\n  ছ → চুপ গরে কিল্লাই বেলা কিসু ন হ..."
+      },
+      {
+        "id": 58,
+        "bangla_input": "এটি আমাদের কাছে উৎসব",
+        "chatgaiya_reference": "ইবে অ্যাঁরার হাছে উৎসব",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "এট": "ইবে অ্যাঁরার হাছে উৎসব",
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  এট → ইবে অ্যাঁরার হাছে উৎসব\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ক → কারিগ..."
+      },
+      {
+        "id": 59,
+        "bangla_input": "কথা বলে চুপ করে নিচে দিকে দেখে",
+        "chatgaiya_reference": "হথা কইয়্যরে চুপ গরে তলাত মিক্কে চ্যাঁই",
+        "model_output": "<extra_id_0> → গোলামরে তোঁয়াইন বাইর গরে",
+        "dictionary_mappings": {
+          "কথ": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+          "বল": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "চ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "কর": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  কথ → হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে \n  বল → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  চ → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  প → চুপ গরে কিল্লাই ..."
+      },
+      {
+        "id": 60,
+        "bangla_input": "রাজা একা একা একটা পিছনে যায়",
+        "chatgaiya_reference": "রাজা একলা একলা উজ্ঞো ফিছে যায়",
+        "model_output": "<extra_id_0> একটা পিছনে যায়",
+        "dictionary_mappings": {
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "জ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "এক": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+          "একট": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  জ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  এক → রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে\n  একট → রাজা রানী উজ্ঞো ডঁর বা..."
+      },
+      {
+        "id": 61,
+        "bangla_input": "যত্নে লুকিয়ে লুকিয়ে কবিতা লিখে দিন পার করে",
+        "chatgaiya_reference": "যত্নেত লুয়োই লুয়োই  কবিতা লিহে দিন ফার গরে",
+        "model_output": "<extra_id_0> করে Chatgaiya",
+        "dictionary_mappings": {
+          "যত": "যত্নেত লুয়োই লুয়োই  কবিতা লিহে দিন ফার গরে",
+          "ন": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ল": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  যত → যত্নেত লুয়োই লুয়োই  কবিতা লিহে দিন ফার গরে\n  ন → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  ল → দাঁত ভাঙি ফেলাইয়্যুম\n  ক → কারিগর ভাঙ্গা ..."
+      },
+      {
+        "id": 62,
+        "bangla_input": "পশু পাখি আমরা কোথায় থাকবো",
+        "chatgaiya_reference": "পশু পাখি অ্যাঁরা হডে থাইক্কুম",
+        "model_output": "<extra_id_0> বাংলায়",
+        "dictionary_mappings": {
+          "পশ": "পশু পাখি অ্যাঁরা হডে থাইক্কুম",
+          "প": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+          "খ": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "আমর": "জমিদার অ্যাঁরা জমিদার",
+          "ক": "কারিগর ভাঙ্গা ঘরত থাহে"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  পশ → পশু পাখি অ্যাঁরা হডে থাইক্কুম\n  প → চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি\n  খ → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  আমর → জমিদার অ্যা..."
+      },
+      {
+        "id": 63,
+        "bangla_input": "এটি আমার মেয়ে তুই আমার মেয়ে না",
+        "chatgaiya_reference": "ইবে অ্যাঁর মাইয়্যা তুঁই অ্যাঁর মাইয়্যা ন",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "এট": "ইবে অ্যাঁরার হাছে উৎসব",
+          "আম": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+          "র": "কারিগর ভাঙ্গা ঘরত থাহে",
+          "ম": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "য়": "আনা দি ডঁর কাট্টল কিনি দিব্যু"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  এট → ইবে অ্যাঁরার হাছে উৎসব\n  আম → তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম\n  র → কারিগর ভাঙ্গা ঘরত থাহে\n  ম → গোলামরে তোঁয়াইন বাইর গরে ইতার স..."
+      },
+      {
+        "id": 64,
+        "bangla_input": "সে দোষ করেছে তাকে বলেন",
+        "chatgaiya_reference": "ইতে দোষ গইজ্জে ইতারে হন",
+        "model_output": "<extra_id_0> করেছে।",
+        "dictionary_mappings": {
+          "স": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "দ": "দাঁত ভাঙি ফেলাইয়্যুম",
+          "ষ": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+          "কর": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+          "ছ": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি"
+        },
+        "prompt_used": "Translate the following Standard Bangla sentence to Chatgaiya (Chittagonian) dialect.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে\n  দ → দাঁত ভাঙি ফেলাইয়্যুম\n  ষ → অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি\n  কর → গোলামরে তোঁয..."
+      }
+    ]
+  },
+  "chatgaiya_to_bangla": {
+    "total_pairs": 65,
+    "results": [
+      {
+        "id": 0,
+        "chatgaiya_input": "কারিগর ভাঙ্গা ঘরত থাহে",
+        "bangla_reference": "কারিগর ভাঙ্গা ঘরে থাকে",
+        "model_output": "<extra_id_0> থাহে",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "গর": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ভ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ঙ": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  গর → কারিগর ভাঙ্গা ঘরে থাকে\n  ভ → কারিগর ভাঙ্গা ঘরে থাকে\n  ঙ → কারিগর ভাঙ্গা ঘরে থাকে\n\nUse..."
+      },
+      {
+        "id": 1,
+        "chatgaiya_input": "দাঁত ভাঙি ফেলাইয়্যুম",
+        "bangla_reference": "দাঁত ভেঙ্গে ফেলবো",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ভ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ঙ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ফ": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  দ → দাঁত ভেঙ্গে ফেলবো\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ভ → কারিগর ভাঙ্গা ঘরে থাকে\n  ঙ → কারিগর ভাঙ্গা ঘরে থাকে\n  ফ → দাঁত ভেঙ্গে ফেলবো\n\nUse these dict..."
+      },
+      {
+        "id": 2,
+        "chatgaiya_input": "গোলামরে তোঁয়াইন বাইর গরে ইতার সামনে হাজির গরে",
+        "bangla_reference": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+        "model_output": "<extra_id_0> করবো।",
+        "dictionary_mappings": {
+          "গ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "মর": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  গ → কারিগর ভাঙ্গা ঘরে থাকে\n  ল → দাঁত ভেঙ্গে ফেলবো\n  মর → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  য → দাঁত ভেঙ্গে..."
+      },
+      {
+        "id": 3,
+        "chatgaiya_input": "আনা দি ডঁর কাট্টল কিনি দিব্যু",
+        "bangla_reference": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+        "model_output": "<extra_id_0> বাংলায়।",
+        "dictionary_mappings": {
+          "আন": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "ড": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  আন → আনা দিয়ে বড় কাঁঠাল কিনে দেবে\n  দ → দাঁত ভেঙ্গে ফেলবো\n  ড → আনা দিয়ে বড় কাঁঠাল কিনে দেবে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ক → কারিগর ভাঙ্গা ঘরে থা..."
+      },
+      {
+        "id": 4,
+        "chatgaiya_input": "চুপ গরে কিল্লাই বেলা কিসু ন হইদ্দি",
+        "bangla_reference": "চুপ করে কেন বেলা কিছু বলছি না",
+        "model_output": "<extra_id_0> ন হইদ্দি",
+        "dictionary_mappings": {
+          "চ": "চুপ করে কেন বেলা কিছু বলছি না",
+          "প": "চুপ করে কেন বেলা কিছু বলছি না",
+          "গর": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  চ → চুপ করে কেন বেলা কিছু বলছি না\n  প → চুপ করে কেন বেলা কিছু বলছি না\n  গর → কারিগর ভাঙ্গা ঘরে থাকে\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  ল → দাঁত ভেঙ্গে ফ..."
+      },
+      {
+        "id": 5,
+        "chatgaiya_input": "তঁইলে ভাত হম হাইয়্যুম",
+        "bangla_reference": "তাহলে ভাত কম খাবো",
+        "model_output": "<extra_id_0> dictionary",
+        "dictionary_mappings": {
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ইল": "তাহলে ভাত কম খাবো",
+          "ভ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "হম": "তাহলে ভাত কম খাবো",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ইল → তাহলে ভাত কম খাবো\n  ভ → কারিগর ভাঙ্গা ঘরে থাকে\n  হম → তাহলে ভাত কম খাবো\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n\nUse these di..."
+      },
+      {
+        "id": 6,
+        "chatgaiya_input": "তুঁই ন দিলে অ্যাঁই অ্যাঁর নানার হাছে যাইয়্যুম",
+        "bangla_reference": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+        "model_output": "<extra_id_0> ন → দাঁত ভেঙ্গে ফেলবো ল → দাঁত ভেঙ্গে ফেলবো",
+        "dictionary_mappings": {
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "ল": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ই → দাঁত ভেঙ্গে ফেলবো\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  দ → দাঁত ভেঙ্গে ফেলবো\n  ল → দাঁত ভেঙ্গে ফেলবো..."
+      },
+      {
+        "id": 7,
+        "chatgaiya_input": "ন জানি হাইতে ক্যান অইব্যু",
+        "bangla_reference": "না জানি খেতে কেমন হবে",
+        "model_output": "<extra_id_0> ন",
+        "dictionary_mappings": {
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "জ": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  জ → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  ইত → গোলামকে খুঁজে ..."
+      },
+      {
+        "id": 8,
+        "chatgaiya_input": "ভাত ন হাইয়্যুম গুসসা ওইয়্যুম অ্যাঁর মনত জ্বালা",
+        "bangla_reference": "ভাত খাবো না রাগ করছি আমার মনে জ্বালা",
+        "model_output": "<extra_id_0> ন",
+        "dictionary_mappings": {
+          "ভ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ইয়": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ভ → কারিগর ভাঙ্গা ঘরে থাকে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  ইয় → দাঁত ভ..."
+      },
+      {
+        "id": 9,
+        "chatgaiya_input": "ইতে হোন বায়না ন ধরি",
+        "bangla_reference": "সে কোন বায়না ধরে না",
+        "model_output": "<extra_id_0> ইতে হোন বায়না",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ব": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "য়ন": "সে কোন বায়না ধরে না"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ব → গোলামকে খুঁজে ..."
+      },
+      {
+        "id": 10,
+        "chatgaiya_input": "ফত্তিন মন্দিরত শেঠজি হানা দান গরে যাইত্যু",
+        "bangla_reference": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত",
+        "model_output": "<extra_id_0> যাইত্যু",
+        "dictionary_mappings": {
+          "ফত": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "মন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "দ": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ফত → প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  মন → গোলামকে খুঁজে বা..."
+      },
+      {
+        "id": 11,
+        "chatgaiya_input": "গফ লিহে বাঁচায়",
+        "bangla_reference": "গল্প লিখে বাঁচায়",
+        "model_output": "<extra_id_0> বাঁচায়",
+        "dictionary_mappings": {
+          "গফ": "গল্প লিখে বাঁচায়",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ব": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "চ": "চুপ করে কেন বেলা কিছু বলছি না"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  গফ → গল্প লিখে বাঁচায়\n  ল → দাঁত ভেঙ্গে ফেলবো\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  ব → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  চ → চুপ করে কেন বেলা ..."
+      },
+      {
+        "id": 12,
+        "chatgaiya_input": "হনঅত্তে হথা কইয়্যরে হনঅত্তে চুপ থাহে ",
+        "bangla_reference": "কখনো কথা বলে কখনো চুপ থাকে",
+        "model_output": "<extra_id_0> dictionary",
+        "dictionary_mappings": {
+          "হনঅত": "কখনো কথা বলে কখনো চুপ থাকে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "হথ": "কখনো কথা বলে কখনো চুপ থাকে",
+          "কইয়": "কখনো কথা বলে কখনো চুপ থাকে",
+          "যর": "কখনো কথা বলে কখনো চুপ থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  হনঅত → কখনো কথা বলে কখনো চুপ থাকে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  হথ → কখনো কথা বলে কখনো চুপ থাকে\n  কইয় → কখনো কথা বলে কখনো চুপ থাকে\n  যর → কখনো কথা ..."
+      },
+      {
+        "id": 13,
+        "chatgaiya_input": "তুঁই হোন স্কুলত ফর",
+        "bangla_reference": "তুই কোন স্কুলে পড়",
+        "model_output": "<extra_id_0> Bengali",
+        "dictionary_mappings": {
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "স": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ই → দাঁত ভেঙ্গে ফেলবো\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  স → গোলামকে খুঁজ..."
+      },
+      {
+        "id": 14,
+        "chatgaiya_input": "তুঁই হাই গুমজন শুরু গর",
+        "bangla_reference": "তুই খেয়ে ঘুমাতে শুরু কর",
+        "model_output": "<extra_id_0> কর",
+        "dictionary_mappings": {
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "গ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "মজন": "তুই খেয়ে ঘুমাতে শুরু কর"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ই → দাঁত ভেঙ্গে ফেলবো\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  গ → কারিগর ভাঙ্গা ঘরে থাকে\n  মজন → তুই খেয়ে ঘুমাতে শুরু কর\n\nUse th..."
+      },
+      {
+        "id": 15,
+        "chatgaiya_input": "বাঘ মামা শিয়ালর উদ্দি গুসসা",
+        "bangla_reference": "বাঘ মামা শিয়ালের উপরে রাগ",
+        "model_output": "<extra_id_0> করা যায়।",
+        "dictionary_mappings": {
+          "ব": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ঘ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ম": "দাঁত ভেঙ্গে ফেলবো",
+          "শ": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত",
+          "য়": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ব → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ঘ → কারিগর ভাঙ্গা ঘরে থাকে\n  ম → দাঁত ভেঙ্গে ফেলবো\n  শ → প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত\n..."
+      },
+      {
+        "id": 16,
+        "chatgaiya_input": "নয়া রাজা দরহার নাই অ্যাঁরার",
+        "bangla_reference": "নতুন রাজা দরকার নেই আমাদের",
+        "model_output": "<extra_id_0> নাই অ্যাঁরার",
+        "dictionary_mappings": {
+          "নয়": "নতুন রাজা দরকার নেই আমাদের",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "জ": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "দরহ": "নতুন রাজা দরকার নেই আমাদের",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  নয় → নতুন রাজা দরকার নেই আমাদের\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  জ → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  দরহ → নতুন রাজা দরকার নেই আমাদের\n  ..."
+      },
+      {
+        "id": 17,
+        "chatgaiya_input": "গম লাইব্যু",
+        "bangla_reference": "ভাল লাগবে",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "গম": "ভাল লাগবে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "ইব": "না জানি খেতে কেমন হবে",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  গম → ভাল লাগবে\n  ল → দাঁত ভেঙ্গে ফেলবো\n  ইব → না জানি খেতে কেমন হবে\n  য → দাঁত ভেঙ্গে ফেলবো\n\nUse these dictionary translations to help with the tran..."
+      },
+      {
+        "id": 18,
+        "chatgaiya_input": "এদ্দুর রাইতে কি কাম অ্যাঁরে হ",
+        "bangla_reference": "এতো রাতে কি কাজ আমাকে বল",
+        "model_output": "<extra_id_0> করবো।",
+        "dictionary_mappings": {
+          "এদ": "এতো রাতে কি কাজ আমাকে বল",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  এদ → এতো রাতে কি কাজ আমাকে বল\n  দ → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ক → কারিগর ভ..."
+      },
+      {
+        "id": 19,
+        "chatgaiya_input": "তুঁই হার ফোয়া",
+        "bangla_reference": "তুঁই কার ছেলে",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ফ": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ই → দাঁত ভেঙ্গে ফেলবো\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ফ → দাঁত ভেঙ্গে ফেলবো\n\nUse these dict..."
+      },
+      {
+        "id": 20,
+        "chatgaiya_input": "অ্যাঁর লেয়াপড়া শেষ গরিতে এহন ও বহুত দিন বাকি",
+        "bangla_reference": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "য়": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ল → দাঁত ভেঙ্গে ফেলবো\n  য় → দাঁত ভেঙ্গে ফেলবো\n\nUse ..."
+      },
+      {
+        "id": 21,
+        "chatgaiya_input": "দেমাগে তুঁর ঠ্যাং মেডিত ন ফইজ্জে",
+        "bangla_reference": "অহংকারে তোর পা মাটিতে পড়েছে না",
+        "model_output": "<extra_id_0> dictionary",
+        "dictionary_mappings": {
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "ম": "দাঁত ভেঙ্গে ফেলবো",
+          "গ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  দ → দাঁত ভেঙ্গে ফেলবো\n  ম → দাঁত ভেঙ্গে ফেলবো\n  গ → কারিগর ভাঙ্গা ঘরে থাকে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n\nUse these dict..."
+      },
+      {
+        "id": 22,
+        "chatgaiya_input": "তার উদ্দি আবার মিডে মিডে বাতাস",
+        "bangla_reference": "তার উপরে আবার মিষ্টি মিষ্টি বাতাস",
+        "model_output": "<extra_id_0> বাতাস",
+        "dictionary_mappings": {
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "উদ": "বাঘ মামা শিয়ালের উপরে রাগ",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "আব": "তার উপরে আবার মিষ্টি মিষ্টি বাতাস"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  উদ → বাঘ মামা শিয়ালের উপরে রাগ\n  দ → দাঁত ভেঙ্গে ফেলবো\n  আব → তার উপরে আবার মিষ্টি মিষ্টি ..."
+      },
+      {
+        "id": 23,
+        "chatgaiya_input": "বছর অনে তো অ্যাঁরে বহুত অফমান গইজ্জে বেজ্ঞুনে",
+        "bangla_reference": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "বছর": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই",
+          "অন": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  বছর → বছর আপনি তো আমাকে খুব অপমান করেছে সবাই\n  অন → বছর আপনি তো আমাকে খুব অপমান করেছে সবাই\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  অ → তুঁই না দিলে আমি আমার ..."
+      },
+      {
+        "id": 24,
+        "chatgaiya_input": "ইতার রঙ বাদামী",
+        "bangla_reference": "তার গায়ের রঙ বাদামী",
+        "model_output": "<extra_id_0> বাদামী",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "রঙ": "তার গায়ের রঙ বাদামী",
+          "ব": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "দ": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  রঙ → তার গায়ের রঙ বাদামী\n  ব → গোলামকে খুঁজে বাহির করে তার সামনে হা..."
+      },
+      {
+        "id": 25,
+        "chatgaiya_input": "বহুত গাড়ি যার রাস্তাত এন গরে",
+        "bangla_reference": "অনেক গাড়ি যায় রাস্তায় এমন করে",
+        "model_output": "<extra_id_0> করবো",
+        "dictionary_mappings": {
+          "বহ": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "গ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ড়": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  বহ → আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  গ → কারিগর ভাঙ্গা ঘরে থাকে\n  ড় → আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন ..."
+      },
+      {
+        "id": 26,
+        "chatgaiya_input": "তীর ইতার ঠ্যাংঅর মেডিত ফইজ্জে",
+        "bangla_reference": "তীর তার পায়ের মাটিতে পড়েছে",
+        "model_output": "<extra_id_0> করবো",
+        "dictionary_mappings": {
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ঠ": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ঠ → প্রতিদিন মন্দিরে শেঠজি খাবার দান কর..."
+      },
+      {
+        "id": 27,
+        "chatgaiya_input": "হক্কল লোক বহুত গম মনত অইলদে",
+        "bangla_reference": "সব লোক অনেক ভাল মনে হচ্ছে",
+        "model_output": "<extra_id_0>:",
+        "dictionary_mappings": {
+          "হক": "সব লোক অনেক ভাল মনে হচ্ছে",
+          "কল": "সব লোক অনেক ভাল মনে হচ্ছে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "বহ": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  হক → সব লোক অনেক ভাল মনে হচ্ছে\n  কল → সব লোক অনেক ভাল মনে হচ্ছে\n  ল → দাঁত ভেঙ্গে ফেলবো\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  বহ → আমার লেখাপড়া শেষ করতে এখ..."
+      },
+      {
+        "id": 28,
+        "chatgaiya_input": "অ্যাঁই বাংলত গান গাঁই",
+        "bangla_reference": "আমি বাংলায় গান গাই",
+        "model_output": "<extra_id_0> গান গাঁই",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "ব": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "লত": "তুই কোন স্কুলে পড়"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  ই → দাঁত ভেঙ্গে ফেলবো\n  ব → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  লত → ত..."
+      },
+      {
+        "id": 29,
+        "chatgaiya_input": "ইতে ভাষণ দন শুরু গইজ্জে",
+        "bangla_reference": "সে ভাষণ দেয়া শুরু করেছে",
+        "model_output": "<extra_id_0> দন শুরু গইজ্জে",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ভ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ষণ": "সে ভাষণ দেয়া শুরু করেছে",
+          "দন": "সে ভাষণ দেয়া শুরু করেছে",
+          "শ": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ভ → কারিগর ভাঙ্গা ঘরে থাকে\n  ষণ → সে ভাষণ দেয়া শুরু করেছে\n  দন → সে ভাষণ দেয়া শুরু করেছে\n  শ → প্..."
+      },
+      {
+        "id": 30,
+        "chatgaiya_input": "রাস্তা অ্যাঁর জীবন",
+        "bangla_reference": "রাস্তা আমার জীবন",
+        "model_output": "<extra_id_0> করুন",
+        "dictionary_mappings": {
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "স": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  স → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাব..."
+      },
+      {
+        "id": 31,
+        "chatgaiya_input": "মার্কেডিং গরে আইসসিল ফর",
+        "bangla_reference": "মার্কেটিং করে আসার পর",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "ম": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ড": "আনা দিয়ে বড় কাঁঠাল কিনে দেবে",
+          "গর": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ম → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  ড → আনা দিয়ে বড় কাঁঠাল কিনে দেবে\n  গর → কারিগর ভাঙ্গা ঘরে থাকে\n\nUs..."
+      },
+      {
+        "id": 32,
+        "chatgaiya_input": "সংসারত কিসু মানুষ আছে ইতারা সুখত থাইতে ন চায়",
+        "bangla_reference": "সংসারে কিছু মানুষ আছে তারা সুখে থাকতে চায় না",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "স": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "রত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ম": "দাঁত ভেঙ্গে ফেলবো",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  স → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  রত → কারিগর ভাঙ্গা ঘরে থাকে\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  ম → দাঁত ভেঙ্গে ফেলবো\n  ন → গোলামকে খুঁ..."
+      },
+      {
+        "id": 33,
+        "chatgaiya_input": "ইতে হাওন থেমে হইলো",
+        "bangla_reference": "সে খাওয়া থেমে বলল",
+        "model_output": "<extra_id_0> করবো",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ওন": "সে খাওয়া থেমে বলল",
+          "থ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ম": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  ওন → সে খাওয়া থেমে বলল\n  থ → কারিগর ভাঙ্গা ঘরে থাকে\n  ম → দাঁত ভেঙ্গ..."
+      },
+      {
+        "id": 34,
+        "chatgaiya_input": "৩ দিনর লাই আইচ্চুস বেজ্ঞুন",
+        "bangla_reference": "৩ দিনের জন্য এসেছিস সবাই",
+        "model_output": "<extra_id_0> ৩ দিনর লাই আইন",
+        "dictionary_mappings": {
+          "৩": "৩ দিনের জন্য এসেছিস সবাই",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "নর": "৩ দিনের জন্য এসেছিস সবাই",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "ই": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ৩ → ৩ দিনের জন্য এসেছিস সবাই\n  দ → দাঁত ভেঙ্গে ফেলবো\n  নর → ৩ দিনের জন্য এসেছিস সবাই\n  ল → দাঁত ভেঙ্গে ফেলবো\n  ই → দাঁত ভেঙ্গে ফেলবো\n\nUse these dict..."
+      },
+      {
+        "id": 35,
+        "chatgaiya_input": "ইতে তো ভুলে গিল ইতে পাতা ধরি আছে",
+        "bangla_reference": "সে তো ভুলে গেল সে পাতা ধরে আছে",
+        "model_output": "<extra_id_0> পাতা ধরি আছে",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ভ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "গ": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ভ → কারিগর ভাঙ্গা ঘরে থাকে\n  ল → দাঁত ভেঙ্গে ফেলবো\n  গ → কারিগর ভাঙ্..."
+      },
+      {
+        "id": 36,
+        "chatgaiya_input": "অ্যাঁর বান্ধবি গিয়্যি গফ গরে",
+        "bangla_reference": "আমার বান্ধবি গিয়ে গল্প করে",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ব": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ব → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ন..."
+      },
+      {
+        "id": 37,
+        "chatgaiya_input": "হালিয়্যে অ্যাঁই চলি যাইয়্যুম",
+        "bangla_reference": "কালকে আমি চলে যাবো",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "য়": "দাঁত ভেঙ্গে ফেলবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  ল → দাঁত ভেঙ্গে ফেলবো\n  য় → দাঁত ভেঙ্গে ফেলবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n\nUse ..."
+      },
+      {
+        "id": 38,
+        "chatgaiya_input": "এই যে দূরে অটঁ গাছ দেহা যার",
+        "bangla_reference": "এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে",
+        "model_output": "<extra_id_0> বাংলায়",
+        "dictionary_mappings": {
+          "এই": "এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "অট": "এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  এই → এই যে দূরে অশ্বত্থ গাছ দেখা যাচ্ছে\n  য → দাঁত ভেঙ্গে ফেলবো\n  দ → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  অট → এই যে দূরে অশ্বত্থ গাছ দ..."
+      },
+      {
+        "id": 39,
+        "chatgaiya_input": "কুত্তা ইতারে ঘিরে এন গরে",
+        "bangla_reference": "কুকুর তাকে ঘিরে এমন করে",
+        "model_output": "<extra_id_0> করে থাকে।",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ঘ": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ঘ → কারিগর..."
+      },
+      {
+        "id": 40,
+        "chatgaiya_input": "ইতে অ্যাঁরে চ্যাঁই হইলো কেডা",
+        "bangla_reference": "সে আমাকে দেখে বলল কে",
+        "model_output": "<extra_id_0> ইত → ইত →",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "চ": "চুপ করে কেন বেলা কিছু বলছি না"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ..."
+      },
+      {
+        "id": 41,
+        "chatgaiya_input": "রাজা রানী উজ্ঞো ডঁর বাড়িত থাহে",
+        "bangla_reference": "রাজা রানী একটা বড় বাড়িতে থাকে",
+        "model_output": "<extra_id_0> নেই",
+        "dictionary_mappings": {
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "জ": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "উজ": "রাজা রানী একটা বড় বাড়িতে থাকে",
+          "ঞ": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  জ → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  উজ → রাজা রানী একটা..."
+      },
+      {
+        "id": 42,
+        "chatgaiya_input": "অ্যাঁই চাচার লগে এক্কানা খাতির গরিবের চেষ্টা গরি",
+        "bangla_reference": "আমি চাচার সাথে একটু খাতির করার চেষ্টা করি",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "চ": "চুপ করে কেন বেলা কিছু বলছি না",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  ই → দাঁত ভেঙ্গে ফেলবো\n  চ → চুপ করে কেন বেলা কিছু বলছি না\n  র → কারিগর ভাঙ্গা ঘর..."
+      },
+      {
+        "id": 43,
+        "chatgaiya_input": "গরু চোরের ফোয়া এহন কুরো চোর হইয়্যে",
+        "bangla_reference": "গরু চোরের ছেলে এখন মুরগি চোর হয়েছে",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "গর": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "চ": "চুপ করে কেন বেলা কিছু বলছি না",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ফ": "দাঁত ভেঙ্গে ফেলবো",
+          "য়": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  গর → কারিগর ভাঙ্গা ঘরে থাকে\n  চ → চুপ করে কেন বেলা কিছু বলছি না\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ফ → দাঁত ভেঙ্গে ফেলবো\n  য় → দাঁত ভেঙ্গে ফেলবো\n\nUse th..."
+      },
+      {
+        "id": 44,
+        "chatgaiya_input": "ইতারার মা কিন্তু ডঁর মাইয়্যারে ভালোবাসে",
+        "bangla_reference": "তাদের মা কিন্তু বড় মেয়েকে ভালোবাসে",
+        "model_output": "<extra_id_0> করবো",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ম": "দাঁত ভেঙ্গে ফেলবো",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ম → দাঁত ভেঙ্গে ফেলবো\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  ন → গোলামকে খুঁ..."
+      },
+      {
+        "id": 45,
+        "chatgaiya_input": "জমিদার অ্যাঁরা জমিদার",
+        "bangla_reference": "জমিদার আমরা জমিদার",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "জম": "জমিদার আমরা জমিদার",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  জম → জমিদার আমরা জমিদার\n  দ → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n\nUs..."
+      },
+      {
+        "id": 46,
+        "chatgaiya_input": "কাউয়া ন বুজে দুক",
+        "bangla_reference": "কাক বুঝে না দুঃখ",
+        "model_output": "<extra_id_0> ন বুজে দুক",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "উয়": "কাক বুঝে না দুঃখ",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ব": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "জ": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  উয় → কাক বুঝে না দুঃখ\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ব → গোলামকে খুঁজে বাহির করে তার সামনে হাজির ক..."
+      },
+      {
+        "id": 47,
+        "chatgaiya_input": "অ্যাঁর রাইত অ্যাঁর পইত্তে",
+        "bangla_reference": "আমার রাত আমার ভোরে",
+        "model_output": "<extra_id_0>্তে",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "পইত": "আমার রাত আমার ভোরে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ..."
+      },
+      {
+        "id": 48,
+        "chatgaiya_input": "অ্যাঁরে উজ্ঞো মাছ দিবেল লাই",
+        "bangla_reference": "আমাকে একটা মাছ দেবার জন্য",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "উজ": "রাজা রানী একটা বড় বাড়িতে থাকে",
+          "ঞ": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  উজ → রাজা রানী একটা বড় বাড়িতে থাকে\n  ঞ → বছর আপনি ত..."
+      },
+      {
+        "id": 49,
+        "chatgaiya_input": "দেহা গরে হবর শুনি",
+        "bangla_reference": "দেখা করে খবর শুনে",
+        "model_output": "<extra_id_0> শুনি",
+        "dictionary_mappings": {
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "গর": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "হবর": "দেখা করে খবর শুনে",
+          "শ": "প্রতিদিন মন্দিরে শেঠজি খাবার দান করে যেত"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  দ → দাঁত ভেঙ্গে ফেলবো\n  হ → কারিগর ভাঙ্গা ঘরে থাকে\n  গর → কারিগর ভাঙ্গা ঘরে থাকে\n  হবর → দেখা করে খবর শুনে\n  শ → প্রতিদিন মন্দিরে শেঠজি খাবার দান কর..."
+      },
+      {
+        "id": 50,
+        "chatgaiya_input": "ইতেই অ্যাঁরার রাজা আজিয়ে তুন",
+        "bangla_reference": "সেই আমাদের রাজা আজকে থেকে",
+        "model_output": "<extra_id_0> করবো।",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ই → দাঁত ভেঙ্গে ফেলবো\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → ক..."
+      },
+      {
+        "id": 51,
+        "chatgaiya_input": "অ্যাঁর যা হথা আইসসিল বন্ধু",
+        "bangla_reference": "আমার যা কথা ছিল বন্ধু",
+        "model_output": "<extra_id_0>।",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "হথ": "কখনো কথা বলে কখনো চুপ থাকে",
+          "আইসস": "মার্কেটিং করে আসার পর"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  হথ → কখনো কথা বলে কখনো চুপ থাকে\n  আইসস → মার্কেটিং ..."
+      },
+      {
+        "id": 52,
+        "chatgaiya_input": "অ্যাঁই যেত্তে হইদ্দি তহন ইতে অ্যাঁর কাছে গুমজন",
+        "bangla_reference": "আমি যখন বলছি তখন সে আমার কাছে ঘুমাতে",
+        "model_output": "<extra_id_0> করছি না।",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "হইদ": "চুপ করে কেন বেলা কিছু বলছি না"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  ই → দাঁত ভেঙ্গে ফেলবো\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  হইদ → চুপ করে কেন বেলা কিছু..."
+      },
+      {
+        "id": 53,
+        "chatgaiya_input": "ইতে এহন কিসু ন গরে",
+        "bangla_reference": "ও এখন কিছু করে না",
+        "model_output": "<extra_id_0> কিসু ন গরে",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "এহন": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "স": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  এহন → আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  স → গোলামকে খুঁজে ..."
+      },
+      {
+        "id": 54,
+        "chatgaiya_input": "হক্কল রাজ্য তুন রাজকন্যার বিয়ার হথা আইব্যু",
+        "bangla_reference": "সব রাজ্য থেকে রাজকন্যার বিয়ের কথা আসছে",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "হক": "সব লোক অনেক ভাল মনে হচ্ছে",
+          "কল": "সব লোক অনেক ভাল মনে হচ্ছে",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "জ": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  হক → সব লোক অনেক ভাল মনে হচ্ছে\n  কল → সব লোক অনেক ভাল মনে হচ্ছে\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  জ → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  য →..."
+      },
+      {
+        "id": 55,
+        "chatgaiya_input": "অ্যাঁই পল অ্যাঁর ঘর বাড়ি নাই",
+        "bangla_reference": "আমি পাগল আমার ঘর বাড়ি নেই",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "ই": "দাঁত ভেঙ্গে ফেলবো",
+          "পল": "আমি পাগল আমার ঘর বাড়ি নেই",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  ই → দাঁত ভেঙ্গে ফেলবো\n  পল → আমি পাগল আমার ঘর বাড়ি নেই\n  র → কারিগর ভাঙ্গা ঘরে থ..."
+      },
+      {
+        "id": 56,
+        "chatgaiya_input": "বউরে ধরি কিলদন অইব্যু",
+        "bangla_reference": "বউকে ধরে ঘুষি দিতে হবে",
+        "model_output": "<extra_id_0> কোন বায়না ধরে না থাকে।",
+        "dictionary_mappings": {
+          "বউর": "বউকে ধরে ঘুষি দিতে হবে",
+          "ধর": "সে কোন বায়না ধরে না",
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "লদন": "বউকে ধরে ঘুষি দিতে হবে",
+          "অইব": "না জানি খেতে কেমন হবে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  বউর → বউকে ধরে ঘুষি দিতে হবে\n  ধর → সে কোন বায়না ধরে না\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  লদন → বউকে ধরে ঘুষি দিতে হবে\n  অইব → না জানি খেতে কেমন হবে\n\nU..."
+      },
+      {
+        "id": 57,
+        "chatgaiya_input": "কোদিন হইয়্যে",
+        "bangla_reference": "কঠিন হয়েছে",
+        "model_output": "<extra_id_0> হইয়্যে",
+        "dictionary_mappings": {
+          "ক": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "হইয়": "গরু চোরের ছেলে এখন মুরগি চোর হয়েছে",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ক → কারিগর ভাঙ্গা ঘরে থাকে\n  দ → দাঁত ভেঙ্গে ফেলবো\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  হইয় → গরু চোরের ছেলে এখন মুরগি চোর হয়েছে\n  য ..."
+      },
+      {
+        "id": 58,
+        "chatgaiya_input": "ইবে অ্যাঁরার হাছে উৎসব",
+        "bangla_reference": "এটি আমাদের কাছে উৎসব",
+        "model_output": "<extra_id_0> ইবে অ্যাঁরা",
+        "dictionary_mappings": {
+          "ইব": "না জানি খেতে কেমন হবে",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "হ": "কারিগর ভাঙ্গা ঘরে থাকে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইব → না জানি খেতে কেমন হবে\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  হ → কারিগর ভাঙ্গা ঘরে ..."
+      },
+      {
+        "id": 59,
+        "chatgaiya_input": "হথা কইয়্যরে চুপ গরে তলাত মিক্কে চ্যাঁই",
+        "bangla_reference": "কথা বলে চুপ করে নিচে দিকে দেখে",
+        "model_output": "<extra_id_0> কেন বেলা কিছু বলছি না",
+        "dictionary_mappings": {
+          "হথ": "কখনো কথা বলে কখনো চুপ থাকে",
+          "কইয়": "কখনো কথা বলে কখনো চুপ থাকে",
+          "যর": "কখনো কথা বলে কখনো চুপ থাকে",
+          "চ": "চুপ করে কেন বেলা কিছু বলছি না",
+          "প": "চুপ করে কেন বেলা কিছু বলছি না"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  হথ → কখনো কথা বলে কখনো চুপ থাকে\n  কইয় → কখনো কথা বলে কখনো চুপ থাকে\n  যর → কখনো কথা বলে কখনো চুপ থাকে\n  চ → চুপ করে কেন বেলা কিছু বলছি না\n  প → চুপ ক..."
+      },
+      {
+        "id": 60,
+        "chatgaiya_input": "রাজা একলা একলা উজ্ঞো ফিছে যায়",
+        "bangla_reference": "রাজা একা একা একটা পিছনে যায়",
+        "model_output": "<extra_id_0> করেন।",
+        "dictionary_mappings": {
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "জ": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "একল": "রাজা একা একা একটা পিছনে যায়",
+          "উজ": "রাজা রানী একটা বড় বাড়িতে থাকে",
+          "ঞ": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  জ → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  একল → রাজা একা একা একটা পিছনে যায়\n  উজ → রাজা রানী একটা বড় বাড়িতে থাক..."
+      },
+      {
+        "id": 61,
+        "chatgaiya_input": "যত্নেত লুয়োই লুয়োই  কবিতা লিহে দিন ফার গরে",
+        "bangla_reference": "যত্নে লুকিয়ে লুকিয়ে কবিতা লিখে দিন পার করে",
+        "model_output": "<extra_id_0> করবো।",
+        "dictionary_mappings": {
+          "যত": "যত্নে লুকিয়ে লুকিয়ে কবিতা লিখে দিন পার করে",
+          "ন": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "ত": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ল": "দাঁত ভেঙ্গে ফেলবো",
+          "য়": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  যত → যত্নে লুকিয়ে লুকিয়ে কবিতা লিখে দিন পার করে\n  ন → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  ত → কারিগর ভাঙ্গা ঘরে থাকে\n  ল → দাঁত ভেঙ্গে ফেল..."
+      },
+      {
+        "id": 62,
+        "chatgaiya_input": "পশু পাখি অ্যাঁরা হডে থাইক্কুম",
+        "bangla_reference": "পশু পাখি আমরা কোথায় থাকবো",
+        "model_output": "<extra_id_0> পাখি",
+        "dictionary_mappings": {
+          "পশ": "পশু পাখি আমরা কোথায় থাকবো",
+          "প": "চুপ করে কেন বেলা কিছু বলছি না",
+          "খ": "সংসারে কিছু মানুষ আছে তারা সুখে থাকতে চায় না",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  পশ → পশু পাখি আমরা কোথায় থাকবো\n  প → চুপ করে কেন বেলা কিছু বলছি না\n  খ → সংসারে কিছু মানুষ আছে তারা সুখে থাকতে চায় না\n  অ → তুঁই না দিলে আমি আমার ন..."
+      },
+      {
+        "id": 63,
+        "chatgaiya_input": "ইবে অ্যাঁর মাইয়্যা তুঁই অ্যাঁর মাইয়্যা ন",
+        "bangla_reference": "এটি আমার মেয়ে তুই আমার মেয়ে না",
+        "model_output": "<extra_id_0>.",
+        "dictionary_mappings": {
+          "ইব": "না জানি খেতে কেমন হবে",
+          "অ": "তুঁই না দিলে আমি আমার নানার কাছে যাবো",
+          "য": "দাঁত ভেঙ্গে ফেলবো",
+          "র": "কারিগর ভাঙ্গা ঘরে থাকে",
+          "ম": "দাঁত ভেঙ্গে ফেলবো"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইব → না জানি খেতে কেমন হবে\n  অ → তুঁই না দিলে আমি আমার নানার কাছে যাবো\n  য → দাঁত ভেঙ্গে ফেলবো\n  র → কারিগর ভাঙ্গা ঘরে থাকে\n  ম → দাঁত ভেঙ্গে ফেলবো\n..."
+      },
+      {
+        "id": 64,
+        "chatgaiya_input": "ইতে দোষ গইজ্জে ইতারে হন",
+        "bangla_reference": "সে দোষ করেছে তাকে বলেন",
+        "model_output": "<extra_id_0> গইজ্জে হন",
+        "dictionary_mappings": {
+          "ইত": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে",
+          "দ": "দাঁত ভেঙ্গে ফেলবো",
+          "ষ": "আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি",
+          "গইজ": "বছর আপনি তো আমাকে খুব অপমান করেছে সবাই",
+          "জ": "গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে"
+        },
+        "prompt_used": "Translate the following Chatgaiya (Chittagonian) dialect sentence to Standard Bangla.\n\nHere are some word translations from the Chatgaiya dictionary:\n  ইত → গোলামকে খুঁজে বাহির করে তার সামনে হাজির করে\n  দ → দাঁত ভেঙ্গে ফেলবো\n  ষ → আমার লেখাপড়া শেষ করতে এখন ও অনেক দিন বাকি\n  গইজ → বছর আপনি তো আমাকে খ..."
+      }
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+
+# DAY 3 ISSUE LOG
+## Date: 2026-08-15 10:38:49
+
+## Few-Shot Prompting Issues
+
+### Errors Encountered:
+1. [List any errors]
+2. [API issues, timeout, etc.]
+
+### Confusions:
+1. Why does the model sometimes ignore the examples?
+2. When does few-shot help vs when does it not?
+3. [Add your confusions]
+
+### Assumptions:
+1. The model can learn from 3-5 examples
+2. The examples are representative of the test set
+3. The model understands the prompt structure
+
+### Observations:
+1. **Direction Differences**:
+   - B2C: [Observations]
+   - C2B: [Observations]
+
+2. **Example Sensitivity**:
+   - Which examples worked best?
+   - Did any examples confuse the model?
+
+3. **Consistency Issues**:
+   - Repeated runs might give different results
+   - [Document any inconsistency]
+
+### Unresolved Issues:
+1. How to prevent the model from copying examples?
+2. How to handle longer sentences?
+3. [List unresolved issues]

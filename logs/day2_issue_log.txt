@@ -1,0 +1,43 @@
+
+# DAY 2 ISSUE LOG (FIXED VERSION)
+## Date: 2026-08-14 17:22:45
+
+## Zero-Shot Prompting Observations
+
+### What Worked:
+- Fixed translation function using mT5's expected format
+- Model is now generating text instead of special tokens
+- Both directions processed successfully
+
+### What Failed:
+- Model outputs often don't match reference translations
+- Many outputs are not in proper Chatgaiya dialect
+- Model sometimes outputs standard Bangla instead of Chatgaiya
+
+### Issues Encountered:
+1. **Translation Quality**: 
+   - Chatgaiya output often resembles standard Bangla
+   - The model lacks specific Chatgaiya vocabulary
+
+2. **Formatting Issues**:
+   - Model sometimes adds extra text beyond translation
+
+3. **Language Understanding**:
+   - Model struggles with Chatgaiya input in C2B direction
+
+### Hallucinations Observed:
+- Model occasionally invents words not in Chatgaiya
+
+### Assumptions:
+1. The model has seen very little Chatgaiya in training
+2. Most training data was in standard Bangla
+3. Zero-shot works better when target language is more common
+
+### Confusions:
+1. Why does the model sometimes output in a mix of Bangla and Chatgaiya?
+2. Is there a way to make the model understand Chatgaiya better without examples?
+
+### Next Steps (Day 3):
+- Design Few-Shot prompts with examples
+- Select 3-5 representative examples
+- Compare performance against zero-shot

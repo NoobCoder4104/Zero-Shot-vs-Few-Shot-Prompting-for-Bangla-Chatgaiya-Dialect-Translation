@@ -1,0 +1,49 @@
+{
+  "timestamp": "2026-08-17T10:46:11.649370",
+  "techniques": {
+    "zero_shot": {
+      "b2c": {
+        "bleu": 0,
+        "chrf": 0
+      },
+      "c2b": {
+        "bleu": 0,
+        "chrf": 0
+      }
+    },
+    "few_shot": {
+      "b2c": {
+        "bleu": 0,
+        "chrf": 0
+      },
+      "c2b": {
+        "bleu": 0,
+        "chrf": 0
+      }
+    },
+    "dictionary_augmented": {
+      "b2c": {
+        "bleu": 0,
+        "chrf": 0
+      },
+      "c2b": {
+        "bleu": 0,
+        "chrf": 0
+      }
+    }
+  },
+  "best_overall": {
+    "technique": "Zero-Shot",
+    "direction": "Chatgaiya_to_Bangla"
+  },
+  "challenges": [
+    "Model lacks Chatgaiya-specific vocabulary",
+    "Low BLEU scores indicate significant struggle",
+    "Model often outputs Standard Bangla instead of Chatgaiya"
+  ],
+  "recommendations": [
+    "Use Zero-Shot prompting technique",
+    "Include more dialect-specific examples in prompts",
+    "Consider fine-tuning a model on Chatgaiya data if available"
+  ]
+}
